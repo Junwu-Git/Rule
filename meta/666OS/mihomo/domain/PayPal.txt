@@ -1,6 +1,6 @@
 # NAME: PayPal
 # AUTHOR: YYDS666
-# UPDATED: 2026-11-28 08:47:53
+# UPDATED: 2026-11-30 07:27:36
 # TOTAL: 245
 +.account-paypal.info
 +.account-paypal.net

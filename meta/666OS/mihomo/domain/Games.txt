@@ -1,7 +1,7 @@
 # NAME: Games
 # AUTHOR: YYDS666
-# UPDATED: 2026-11-28 08:46:26
-# TOTAL: 1062
+# UPDATED: 2026-11-30 07:25:39
+# TOTAL: 1067
 +.100classicbooks.com
 +.17173.com
 +.17173cdn.com
@@ -151,6 +151,7 @@
 +.championshipseriesleague.com
 +.changyou.com
 +.chillingo.com
++.chunithm.wahlap.com
 +.chunkbase.com
 +.clash.com
 +.clashmini.com
@@ -262,6 +263,7 @@
 +.faceit-cdn.net
 +.faceit.com
 +.fanatical.com
++.fce.gg
 +.feihuo.com
 +.ficgs.com
 +.fifastreet.com
@@ -423,6 +425,7 @@
 +.maddenseason.net
 +.maddenseason.org
 +.mail4399.com
++.maimai.wahlap.com
 +.maindown4399.com
 +.makearmanotwar.com
 +.marioandluigidreamteam.com
@@ -810,6 +813,7 @@
 +.teamneedforspeed.com
 +.tellmewhygame.com
 +.testplus.cn
++.tgk-wcaime.wahlap.com
 +.tgpro.top
 +.tgprocs.net
 +.thedreadwolfrises.com
@@ -863,6 +867,7 @@
 +.vrzwk.com
 +.vrzwk.net
 +.vrzwk.top
++.wahlap.net
 +.wanmei.com
 +.wanwan4399.com
 +.wargaming.com

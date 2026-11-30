@@ -1,7 +1,7 @@
 # NAME: Dev
 # AUTHOR: YYDS666
-# UPDATED: 2026-11-28 08:46:27
-# TOTAL: 560
+# UPDATED: 2026-11-30 07:25:47
+# TOTAL: 565
 DOMAIN-SUFFIX,01.org
 DOMAIN-SUFFIX,accountkit.com
 DOMAIN-SUFFIX,acpica.com
@@ -55,6 +55,7 @@ DOMAIN-SUFFIX,buckbuild.com
 DOMAIN-SUFFIX,bugsnag.com
 DOMAIN-SUFFIX,builtwithnix.org
 DOMAIN-SUFFIX,busybox.net
+DOMAIN-SUFFIX,cachix.org
 DOMAIN-SUFFIX,cafe.github.com
 DOMAIN-SUFFIX,calendarserver.org
 DOMAIN-SUFFIX,canonical.com
@@ -91,6 +92,7 @@ DOMAIN-SUFFIX,dart.dev
 DOMAIN-SUFFIX,dartlang.org
 DOMAIN-SUFFIX,dartpad.dev
 DOMAIN-SUFFIX,datalore.io
+DOMAIN-SUFFIX,debian.map.fastlydns.net
 DOMAIN-SUFFIX,debian.org
 DOMAIN-SUFFIX,deno.com
 DOMAIN-SUFFIX,deno.land
@@ -417,6 +419,7 @@ DOMAIN-SUFFIX,redislabs.com
 DOMAIN-SUFFIX,regex101.com
 DOMAIN-SUFFIX,remirepo.net
 DOMAIN-SUFFIX,renderingtoolkit.org
+DOMAIN-SUFFIX,replit.com
 DOMAIN-SUFFIX,repo.new
 DOMAIN-SUFFIX,researchandcare.org
 DOMAIN-SUFFIX,rocksdb.com
@@ -491,6 +494,7 @@ DOMAIN-SUFFIX,timelinestoryteller.com
 DOMAIN-SUFFIX,timestamp.apple.com
 DOMAIN-SUFFIX,tmimgcdn.com
 DOMAIN-SUFFIX,topcoder.com
+DOMAIN-SUFFIX,tortoisegit.org
 DOMAIN-SUFFIX,ubuntu-touch.io
 DOMAIN-SUFFIX,ubuntu.com
 DOMAIN-SUFFIX,ubuntu.net
@@ -513,6 +517,7 @@ DOMAIN-SUFFIX,videolan.org
 DOMAIN-SUFFIX,videopress.com
 DOMAIN-SUFFIX,vim.org
 DOMAIN-SUFFIX,visualstudio-staging.com
+DOMAIN-SUFFIX,vivox.com
 DOMAIN-SUFFIX,vsassets.io
 DOMAIN-SUFFIX,vscode-cdn.net
 DOMAIN-SUFFIX,vscode-unpkg.net

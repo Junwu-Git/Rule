@@ -1,7 +1,7 @@
 # NAME: NewsMedia
 # AUTHOR: YYDS666
-# UPDATED: 2026-11-28 08:46:25
-# TOTAL: 1580
+# UPDATED: 2026-11-30 07:27:28
+# TOTAL: 1598
 +.1917live.red
 +.1degree.com.au
 +.1prime.ru
@@ -175,6 +175,7 @@
 +.bookclubgirl.com
 +.bowenpress.com
 +.boxun.com
++.bravotv.com
 +.breitbart.com
 +.bridge-studio.co.uk
 +.broadpressinc.com
@@ -237,6 +238,7 @@
 +.cn-cdn1.skymansion.net
 +.cna.com.tw
 +.cnbc.com
++.cnbccouncils.com
 +.cnbcfm.com
 +.cnbeta.com
 +.cnbeta.com.tw
@@ -415,6 +417,7 @@
 +.financialadvisoriq.com
 +.flatmates.com.au
 +.fnlondon.com
++.focusfeatures.com
 +.forbes.com
 +.forbesimg.com
 +.fortuneinsight.com
@@ -669,6 +672,7 @@
 +.harpercollinschildrensbooks.co.uk
 +.harpercollinschristian.com
 +.harpercollinsspeakersbureau.com
++.hayu.com
 +.hcpdts.com
 +.headlinejobs.hk
 +.heraldsun.com.au
@@ -717,6 +721,7 @@
 +.ignites.com
 +.ignitesasia.com
 +.igniteseurope.com
++.illumination.com
 +.ind.sh
 +.india.com
 +.indiancolleges.com
@@ -844,7 +849,6 @@
 +.moveaws.com
 +.mpfinance.com
 +.mpweekly.com
-+.msnbc.com
 +.mtvnservices.com
 +.my-formosa.com
 +.my-magazine.me
@@ -892,8 +896,11 @@
 +.nbcolympics.com
 +.nbcsports.com
 +.nbcudigitaladops.com
++.nbcumv.com
 +.nbcuni.com
++.nbcunicareers.com
 +.nbcuniversal.com
++.nbcuniversalprivacy.com
 +.neigbuy.com
 +.neow.in
 +.neowin.net
@@ -1310,6 +1317,7 @@
 +.techtudo.com
 +.techtudo.com.br
 +.teenchoice.com
++.telemundo.com
 +.testonfox.com
 +.the-japan-news.com
 +.the-tls.co.uk
@@ -1410,21 +1418,31 @@
 +.udn.com.tw
 +.udndata.com
 +.udnfunlife.com
++.udxfpp.com
 +.ukraina.ru
 +.ulifestyle.com.hk
 +.umagazine.com.hk
 +.umsoplaneta.com
 +.umsoplaneta.com.br
++.universalbeijingresort.com
++.universalhorrorunleashed.com
++.universalkidsresort.com
 +.universalorlando.com
++.universalpictures.co.uk
 +.universalpictures.com
++.universalpicturesathome.com
 +.universalpicturesinternational.com
++.universalproductsexperiences.com
 +.universalstudioshollywood.com
++.universalukproject.co.uk
 +.unwire.hk
++.uphe.com
 +.upholdjustice.org
 +.upmedia.mg
 +.urduvoa.com
 +.usatoday.com
 +.usatodaynetworkservice.com
++.usj.co.jp
 +.valor.com.br
 +.valoreconomico.com.br
 +.valorinveste.com

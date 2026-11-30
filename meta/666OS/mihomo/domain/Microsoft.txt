@@ -1,7 +1,7 @@
 # NAME: Microsoft
 # AUTHOR: YYDS666
-# UPDATED: 2026-11-28 08:46:25
-# TOTAL: 762
+# UPDATED: 2026-11-30 07:27:29
+# TOTAL: 763
 +.1drv.com
 +.1drv.ms
 +.21vbc.com
@@ -644,6 +644,7 @@
 +.xboxstudios.com
 +.xbx.lv
 +.yammer.com
+aurora-customization-usw2.lithium.com
 az764295.vo.msecnd.net
 azure.microsoft.com
 azuremarketplace.microsoft.com

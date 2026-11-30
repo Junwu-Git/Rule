@@ -1,7 +1,7 @@
 # NAME: Dev
 # AUTHOR: YYDS666
-# UPDATED: 2026-11-28 08:46:27
-# TOTAL: 695
+# UPDATED: 2026-11-30 07:25:47
+# TOTAL: 700
 +.01.org
 +.accountkit.com
 +.acpica.com
@@ -55,6 +55,7 @@
 +.bugsnag.com
 +.builtwithnix.org
 +.busybox.net
++.cachix.org
 +.cafe.github.com
 +.calendarserver.org
 +.canonical.com
@@ -91,6 +92,7 @@
 +.dartlang.org
 +.dartpad.dev
 +.datalore.io
++.debian.map.fastlydns.net
 +.debian.org
 +.deno.com
 +.deno.land
@@ -443,6 +445,7 @@
 +.regex101.com
 +.remirepo.net
 +.renderingtoolkit.org
++.replit.com
 +.repo.new
 +.researchandcare.org
 +.researchkit.cn
@@ -529,6 +532,7 @@
 +.timestamp.apple.com
 +.tmimgcdn.com
 +.topcoder.com
++.tortoisegit.org
 +.ubuntu-touch.io
 +.ubuntu.com
 +.ubuntu.net
@@ -556,6 +560,7 @@
 +.visualstudio.com
 +.visualstudio.eu
 +.visualstudio.net
++.vivox.com
 +.vsassets.io
 +.vscode-cdn.net
 +.vscode-unpkg.net
