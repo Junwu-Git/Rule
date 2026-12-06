@@ -1,8 +1,9 @@
 # NAME: Games
 # AUTHOR: YYDS666
-# UPDATED: 2026-12-04 17:20:55
-# TOTAL: 1067
+# UPDATED: 2026-12-06 07:33:01
+# TOTAL: 1081
 +.100classicbooks.com
++.123u.com
 +.17173.com
 +.17173cdn.com
 +.1y.com
@@ -57,6 +58,7 @@
 +.71acg.com
 +.71acg.net
 +.7k7k.com
++.7road.com
 +.9game.cn
 +.9xgame.com
 +.abdf002.com
@@ -341,6 +343,7 @@
 +.hoyo.link
 +.hoyolab.com
 +.hoyoverse.com
++.huanle.com
 +.humancoexperience.com
 +.humblebundle.com
 +.hutpromos.com
@@ -359,6 +362,7 @@
 +.joinsquad.com
 +.joyjoy.net
 +.juequling.com
++.juwan.com
 +.kgisystems.com
 +.king.com
 +.kirbysepicyarn.com
@@ -378,6 +382,7 @@
 +.konamisportsclub.jp
 +.konamistyle.jp
 +.kraftonde.com
++.ku25.com
 +.kyurem.com
 +.langrenclub.com
 +.laohu.com
@@ -399,6 +404,7 @@
 +.legendofzelda.cn
 +.legendofzelda.com.cn
 +.leyuansu.com
++.lezi.com
 +.limbuscompany.global
 +.limbuscompanyapi.com
 +.limbuscompanycdn.org
@@ -416,6 +422,7 @@
 +.lolusercontent.com
 +.longtugame.com
 +.lordofultima.com
++.lovengame.com
 +.loverslab.com
 +.lowiro.com
 +.lpl.com.cn
@@ -702,7 +709,9 @@
 +.rsg.sc
 +.rstatic.net
 +.ruinedking.com
++.ruyi.cn
 +.s.team
++.sanguosha.cn
 +.sanguosha.com
 +.sdo.com
 +.seagroup.com
@@ -730,6 +739,7 @@
 +.sledgehammergames.com
 +.snk-corp.co.jp
 +.snk-corp.info
++.snkesports.com
 +.snkplaymore.info
 +.solidstate.com
 +.sonyentertainmentnetwork.com
@@ -868,6 +878,7 @@
 +.vrzwk.net
 +.vrzwk.top
 +.wahlap.net
++.wan.com
 +.wanmei.com
 +.wanwan4399.com
 +.wargaming.com
@@ -949,6 +960,7 @@
 +.ynoproject.net
 +.yo-star.com
 +.yogify.com
++.yokagames.com
 +.yokaverse.com
 +.yoshisnewisland.com
 +.yostar-pictures.co.jp
@@ -966,6 +978,8 @@
 +.zenlesszonezero.com
 +.zhuoyou.com
 +.zjshulong.com
++.zt-g.com
++.ztgame.com
 +.zx.com
 +.zynga.com
 +.zyngaplayersupport.com

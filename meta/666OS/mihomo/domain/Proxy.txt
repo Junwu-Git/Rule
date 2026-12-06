@@ -1,7 +1,7 @@
 # NAME: Proxy
 # AUTHOR: YYDS666
-# UPDATED: 2026-12-04 17:20:54
-# TOTAL: 27564
+# UPDATED: 2026-12-06 07:33:05
+# TOTAL: 27570
 +.000webhost.com
 +.01.org
 +.02weqj32.com
@@ -1338,6 +1338,7 @@
 +.alibabacloud.com.my
 +.alibabacloud.com.sg
 +.alibabacloud.com.tw
++.alibabacloudsso.com
 +.alicloud.com
 +.alienware.ae
 +.alienware.at
@@ -17474,6 +17475,7 @@
 +.open.firstory.me
 +.openai.com
 +.openai.org
++.openaimerge.com
 +.openamt.com
 +.openapi-quote.longbridge.cn
 +.openapi-trade.longbridge.cn
@@ -17962,6 +17964,7 @@
 +.paywb.com
 +.paywb.ru
 +.payypal.com
++.payzonaecom.com
 +.pbabes.com
 +.pbjar1205.pro
 +.pbs.org
@@ -19127,6 +19130,7 @@
 +.qcomgeo2.com
 +.qctconnect.com
 +.qdiehzz7.me
++.qgcmz.com
 +.qgirl.com.tw
 +.qi-gong.me
 +.qianbai.tw
@@ -20185,6 +20189,7 @@
 +.search.com
 +.search.xxx
 +.search.yahoo.co.jp
++.searchgpt.com
 +.searchlightpictures.com
 +.searx.me
 +.seasidestory.tokyo
@@ -20952,6 +20957,7 @@
 +.snjulebu.com
 +.snk-corp.co.jp
 +.snk-corp.info
++.snkesports.com
 +.snkplaymore.info
 +.snmc.io
 +.snow.me
@@ -23637,6 +23643,7 @@
 +.viber.co
 +.viber.com
 +.viber.me
++.vibes.ai
 +.victimsofcommunism.org
 +.vid.me
 +.vidble.com
@@ -24325,6 +24332,7 @@
 +.waccas.com
 +.wadax.ne.jp
 +.waffle1999.com
++.waifulabs.com
 +.waildberies.ru
 +.wainao.me
 +.waisongcha.com
@@ -25295,6 +25303,7 @@
 +.xn--ruq8a011kt6y.xn--hxt814e
 +.xn--sgt856gbjl.cc
 +.xn--sjqr38j.com
++.xn--tiq30f9x7a5ym3tz.com
 +.xn--tkry91n.com
 +.xn--u2u927b.com
 +.xn--ubt498knmf.com
@@ -25868,6 +25877,7 @@
 +.yb-payment.ru
 +.yccdn.ru
 +.yclients.com
++.yclients.ru
 +.ycombinator.com
 +.ydb.tech
 +.ydn.com.tw
@@ -26540,7 +26550,6 @@ apple-relay.apple.com
 apple-relay.cloudflare.com
 apple-relay.fastly-edge.com
 apple-tv-plus-press.apple.com
-apple.com.akadns.net
 apple.comscoreresearch.com
 appleworldwidedeveloper.hb-api.omtrdc.net
 appleworldwidedeveloper.sc.omtrdc.net
@@ -26639,7 +26648,6 @@ cn-proxy.com
 cn.fmnnow.com
 cn.shafaqna.com
 community.oneplus.com
-configuration-lb.ls-apple.com.akadns.net
 copilot-proxy.githubusercontent.com
 copilot-telemetry-service.githubusercontent.com
 copilot-telemetry.githubusercontent.com
@@ -27089,7 +27097,6 @@ psg-int-eastus.cloudapp.net
 pubg1.battleye.com
 public-us-pingsx.api.clonoth.com
 publicca.googleapis.com
-push-apple.com.akadns.net
 pvr-hamivideo.cdn.hinet.net
 q676790b.pmhcjk.com
 qmp4.com
@@ -27530,7 +27537,6 @@ wwis-dubc1-vip96.adobe.com
 wwis-dubc1-vip97.adobe.com
 wwis-dubc1-vip98.adobe.com
 wwis-dubc1-vip99.adobe.com
-www-cdn.icloud.com.akadns.net
 www.antd.org
 www.aolnews.com
 www.cmoinc.org

@@ -1,12 +1,14 @@
 # NAME: AI
 # AUTHOR: YYDS666
-# UPDATED: 2026-12-04 17:20:55
-# TOTAL: 315
+# UPDATED: 2026-12-06 07:33:07
+# TOTAL: 323
 +.agentclientprotocol.com
 +.ai.com
++.ai.meta.com
 +.ai.studio
 +.aicode.googleapis.com
 +.aida.googleapis.com
++.aidemos.meta.com
 +.aiproxy.io
 +.aisandbox-pa.googleapis.com
 +.aistudio.google.com
@@ -149,6 +151,7 @@
 +.leonardo.ai
 +.livekit.cloud
 +.liveperson.net
++.llama.com
 +.lmstudio.ai
 +.lovart.ai
 +.lpsnmedia.net
@@ -187,6 +190,7 @@
 +.openai.org
 +.openaiapi-site.azureedge.net
 +.openaicom.imgix.net
++.openaimerge.com
 +.openart.ai
 +.openclaw.ai
 +.opencode.ai
@@ -207,6 +211,7 @@
 +.replika.com
 +.robinfrontend-pa.googleapis.com
 +.runwayml.com
++.searchgpt.com
 +.segment.io
 +.sentry.io
 +.sider.ai
@@ -228,6 +233,7 @@
 +.tripo3d.ai
 +.turn.livekit.cloud
 +.typesafe.ai
++.vibes.ai
 +.windsurf.build
 +.windsurf.com
 +.x.ai
@@ -295,6 +301,8 @@ mj.run
 notebooklm-pa.googleapis.com
 notebooklm.googleapis.com
 o1158394.ingest.us.sentry.io
+o207216.ingest.sentry.io
+o207216.ingest.us.sentry.io
 o33249.ingest.sentry.io
 o33249.ingest.us.sentry.io
 openai-api.arkoselabs.com
