@@ -1,6 +1,6 @@
 # NAME: YouTube
 # AUTHOR: YYDS666
-# UPDATED: 2026-12-06 07:34:28
+# UPDATED: 2026-12-08 13:53:16
 # TOTAL: 178
 +.ads.youtube.com
 +.ggpht.cn
