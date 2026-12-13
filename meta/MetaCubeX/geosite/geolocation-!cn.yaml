@@ -26,7 +26,11 @@ payload:
     - afa7f374f51cc8991.awsglobalaccelerator.com
     - agb9r0ad.qllfkl.com
     - ai.google.dev
+    - aicode.clients.google.com
+    - aicode.clients6.google.com
+    - alkalicore-pa.clients.google.com
     - alkalicore-pa.clients6.google.com
+    - alkalimakersuite-pa.clients.google.com
     - alkalimakersuite-pa.clients6.google.com
     - alt1-mtalk.google.com
     - alt2-mtalk.google.com
@@ -42,6 +46,7 @@ payload:
     - anime-rule34-world.b-cdn.net
     - antigravity-pa.googleapis.com
     - antigravity.googleapis.com
+    - antigravity.static.usercontent.goog
     - aod-pod-uk-live.akamaized.net
     - api-p.videomarket.jp
     - api.viu.now.com
@@ -654,6 +659,7 @@ payload:
     - vscode.search.windows.net
     - vsmarketplacebadge.apphb.com
     - wb-agora-hydra-file-storage-k1.s3.amazonaws.com
+    - webchannel-alkalimakersuite-pa.clients.google.com
     - webchannel-alkalimakersuite-pa.clients6.google.com
     - weblive-hamivideo.cdn.hinet.net
     - weblivea-hamivideo.cdn.hinet.net
@@ -844,7 +850,7 @@ payload:
     - +.android
     - +.amazon
     - +.jetbrains.space
-    - +.canon.uz
+    - +.apple.hr
     - +.12joursdecadeauxdeitunes.com
     - +.12vpn.com
     - +.12vpn.net
@@ -2740,7 +2746,7 @@ payload:
     - +.apple.fr
     - +.apple.hamburg
     - +.apple.hn
-    - +.apple.hr
+    - +.jiuse.ai
     - +.apple.hu
     - +.apple.ie
     - +.apple.in
@@ -3851,7 +3857,7 @@ payload:
     - +.beatbydremonster.com
     - +.beatbydreuk2014.com
     - +.beatdrdres.com
-    - +.beatfactoryoutlets.com
+    - +.jitsi.org
     - +.beatmonstersaustralia.net
     - +.beats-by-dre-australia.com
     - +.beats-bydrdre.net
@@ -5749,7 +5755,7 @@ payload:
     - +.canon.sk
     - +.canon.tj
     - +.canon.ua
-    - +.jiuse.ai
+    - +.canon.uz
     - +.canonfoundation.org
     - +.canonical.com
     - +.canonproprinters.com
@@ -8091,7 +8097,7 @@ payload:
     - +.ducksear.ch
     - +.duckside.com
     - +.dudethrill.com
-    - +.xxxvogue.net
+    - +.duga.jp
     - +.duihua.org
     - +.duihuahrjournal.org
     - +.dukgo.com
@@ -8110,13 +8116,14 @@ payload:
     - +.durex.at
     - +.durex.be
     - +.durex.cl
+    - +.xxxvogue.net
     - +.xxxvirtualworld.com
     - +.xxxvidso.com
     - +.xxxvidos.vip
     - +.xxxvideoszoo.com
     - +.xxxvideos247.com
-    - +.xxxvideor.com
     - +.durex.com
+    - +.xxxvideor.com
     - +.xxxvideoamatoriali.com
     - +.xxxvideo.world
     - +.xxxvideo.vip
@@ -8127,7 +8134,6 @@ payload:
     - +.xxxtubenote.com
     - +.xxxtubegf.com
     - +.xxxtubedot.com
-    - +.xxxtubeasian.net
     - +.durex.cz
     - +.durex.de
     - +.durex.dk
@@ -8185,10 +8191,10 @@ payload:
     - +.dydx.exchange
     - +.dyfl1.pw
     - +.dykycl.com
-    - +.xxxtube1.com
+    - +.xxxtubeasian.net
     - +.dynacw.com
+    - +.xxxtube1.com
     - +.xxxteenanal.net
-    - +.xxxstreams.watch
     - +.dynafleetonline.com
     - +.dynamics.com
     - +.dynamobuilds.com
@@ -8198,7 +8204,7 @@ payload:
     - +.dynawebinc.com
     - +.dyncdn.me
     - +.dynu.com
-    - +.xxxstreams.org
+    - +.xxxstreams.watch
     - +.dysfz.cc
     - +.dzcdn.net
     - +.dzen.ru
@@ -8207,16 +8213,16 @@ payload:
     - +.e-bay.it
     - +.e-bay.net
     - +.e-cba.org
-    - +.xxxstreams.eu
+    - +.xxxstreams.org
     - +.e-estate.jp
     - +.e-gold.com
     - +.e-goods.ru
     - +.e-hentai.org
     - +.e-hentaidb.com
-    - +.xxxshame.com
+    - +.xxxstreams.eu
     - +.e-szigno.hu
     - +.e-tugra.com
-    - +.xxxsexzoo.com
+    - +.xxxshame.com
     - +.e123.hk
     - +.e5.sk
     - +.e53w.com
@@ -8232,7 +8238,7 @@ payload:
     - +.eacodigos.com
     - +.eadultgames.com
     - +.eafootballworld.com
-    - +.xxxsextubes.com
+    - +.xxxsexzoo.com
     - +.eamirrorsedge.com
     - +.eamobile.com
     - +.eamythic.com
@@ -8256,9 +8262,9 @@ payload:
     - +.eastasiaforum.org
     - +.eastbabes.com
     - +.eastore.com
-    - +.xxxsexocasero.com
+    - +.xxxsextubes.com
     - +.eastturkistangovernmentinexile.us
-    - +.xxxsexcinema.com
+    - +.xxxsexocasero.com
     - +.easy-jtag.com
     - +.easy.ac
     - +.easyanticheat.net
@@ -8292,11 +8298,12 @@ payload:
     - +.ebay.be
     - +.ebay.ca
     - +.ebay.ch
+    - +.xxxsexcinema.com
     - +.xxxsexanal.com
     - +.xxxscenes.net
     - +.xxxreal.com
-    - +.xxxpornzeed.com
     - +.ebay.com
+    - +.xxxpornzeed.com
     - +.xxxpornotuber.com
     - +.xxxpornmovs.com
     - +.xxxpornhd.pro
@@ -8304,7 +8311,6 @@ payload:
     - +.xxxporn123.com
     - +.xxxporn.su
     - +.xxxpicz.com
-    - +.xxxpenguin.com
     - +.ebay.de
     - +.ebay.es
     - +.ebay.fr
@@ -8340,7 +8346,7 @@ payload:
     - +.ebaycafe.com
     - +.ebaycar.com
     - +.ebaycareers.com
-    - +.xxxnxx.me
+    - +.xxxpenguin.com
     - +.ebaycdn.net
     - +.ebaychina.net
     - +.ebayclassifieds.com
@@ -8441,13 +8447,13 @@ payload:
     - +.ebayvietnam.net
     - +.ebayworlds.com
     - +.ebayy.com
-    - +.xxxnu.com
+    - +.xxxnxx.me
     - +.ebenporno.com
     - +.ebonyinlove.com
     - +.ebonythots.com
     - +.ebonywebcamhub.com
     - +.eboobstore.com
-    - +.xxxnewvideos.com
+    - +.xxxnu.com
     - +.ebookforipad.com
     - +.ebsco.com
     - +.ebscohost.com
@@ -8455,8 +8461,8 @@ payload:
     - +.ebuyer.com
     - +.ecbsn.com
     - +.ecchinohentai.ru
+    - +.xxxnewvideos.com
     - +.xxxner.com
-    - +.xxxn.tv
     - +.ecgapp.net
     - +.echichimato.com
     - +.echocdn.com
@@ -8477,7 +8483,7 @@ payload:
     - +.edbi.ir
     - +.edcity.hk
     - +.edengay.net
-    - +.xxxn.me
+    - +.xxxn.tv
     - +.edgecastcdn.net
     - +.edgedatg.com
     - +.edgefonts.net
@@ -8508,7 +8514,7 @@ payload:
     - +.eft-store.com
     - +.efukt.com
     - +.egghead.io
-    - +.xxxmovies.pro
+    - +.xxxn.me
     - +.egotastic.com
     - +.egta.com
     - +.ehgt.org
@@ -8553,7 +8559,7 @@ payload:
     - +.elgoog.im
     - +.elifesciences.org
     - +.eligens.cl
-    - +.xxxmovies.fun
+    - +.xxxmovies.pro
     - +.eligens.io
     - +.elite.com
     - +.elitebabes.com
@@ -8570,7 +8576,7 @@ payload:
     - +.elsevier-ae.com
     - +.elsevier.com
     - +.elsevier.io
-    - +.xxxmomporn.tube
+    - +.xxxmovies.fun
     - +.emac.in
     - +.emagic.de
     - +.emb.ru
@@ -8601,7 +8607,7 @@ payload:
     - +.ems-ph.org
     - +.emule-ed2k.com
     - +.emulefans.com
-    - +.xxxmofo.com
+    - +.xxxmomporn.tube
     - +.enablementadobe.com
     - +.enanyang.my
     - +.enbank.ir
@@ -8627,11 +8633,12 @@ payload:
     - +.energystarbuildings.com
     - +.enewstree.com
     - +.enf-cmnf.com
+    - +.xxxmofo.com
     - +.xxxmatures.net
-    - +.xxxmaturepussypics.com
     - +.enfaaplus.com
     - +.enfababy.com
     - +.enfabebe.com
+    - +.xxxmaturepussypics.com
     - +.xxxlucah.com
     - +.xxxlesbians.me
     - +.xxxland.net
@@ -8644,10 +8651,9 @@ payload:
     - +.xxxhomefuck.com
     - +.xxxhentaipics.pro
     - +.xxxhentaipics.com
-    - +.xxxhentai.net
     - +.enfagrow4.com
+    - +.xxxhentai.net
     - +.xxxhdporn.cc
-    - +.xxxhd.pro
     - +.enfamil.ca
     - +.enfamil.com
     - +.enfamil.es
@@ -8656,12 +8662,12 @@ payload:
     - +.enfasmart.com
     - +.engadget.com
     - +.engineeringvillage.com
-    - +.xxxgratisfilms.com
+    - +.xxxhd.pro
     - +.enjoyasianporn.com
     - +.enjoyfuck.com
     - +.enlisted.net
     - +.enpass.io
-    - +.xxxgirls88.com
+    - +.xxxgratisfilms.com
     - +.enpirion.com
     - +.enspireformula.com
     - +.enteentegeh.de
@@ -8698,10 +8704,10 @@ payload:
     - +.epikporn.com
     - +.epinions.com
     - +.episodic.com
+    - +.xxxgirls88.com
     - +.xxxgames.games
-    - +.xxxgames.biz
     - +.epoch.cloud
-    - +.xxxfuckmom.com
+    - +.xxxgames.biz
     - +.epochbase.com
     - +.epochbuy.com
     - +.epochcar.com
@@ -8714,15 +8720,15 @@ payload:
     - +.epochtimes-bg.com
     - +.epochtimes-romania.com
     - +.epochtimes.bg
+    - +.xxxfuckmom.com
     - +.xxxfree.watch
     - +.xxxforte.com
-    - +.xxxflare.com
     - +.epochtimes.com
+    - +.xxxflare.com
     - +.xxxfiles.com
     - +.xxxfile.org
     - +.xxxengine.net
     - +.xxxdinotube.com
-    - +.xxxdesi.cc
     - +.epochtimes.cz
     - +.epochtimes.de
     - +.epochtimes.eu
@@ -8738,13 +8744,13 @@ payload:
     - +.epochweek.com
     - +.epochweekly.com
     - +.eporner.com
-    - +.xxxdan.com
+    - +.xxxdesi.cc
     - +.eprintsw.com
     - +.epsilon.jp
     - +.equinox.io
     - +.era-invest.ru
     - +.erabaru.net
-    - +.xxxcomics.org
+    - +.xxxdan.com
     - +.eraofconnection.com
     - +.erights.net
     - +.erito.com
@@ -8768,8 +8774,8 @@ payload:
     - +.eroan.xyz
     - +.erocurves.com
     - +.erodaizensyu.com
+    - +.xxxcomics.org
     - +.xxxclub.club
-    - +.xxxbunker.com
     - +.erodougazo.com
     - +.erodoujinlog.com
     - +.erodoujinshi-world.com
@@ -8811,7 +8817,7 @@ payload:
     - +.erosberry.com
     - +.eroshiko.net
     - +.erotelki.org
-    - +.xxxbullet.com
+    - +.xxxbunker.com
     - +.eroterest.net
     - +.erothots.co
     - +.erotic-artsites.com
@@ -8831,9 +8837,9 @@ payload:
     - +.es-visiontimes.com
     - +.esbeatsbydrebuy.com
     - +.escandinavia-arg.com
-    - +.xxxbule.com
+    - +.xxxbullet.com
     - +.escapefromtarkov.com
-    - +.xxxbolivianas.com
+    - +.xxxbule.com
     - +.escobarvip.it
     - +.escort.guide
     - +.escortamsterdam1.com
@@ -8847,8 +8853,8 @@ payload:
     - +.esetsoftware.com
     - +.esforce.com
     - +.esforce.ru
+    - +.xxxbolivianas.com
     - +.xxxbit.com
-    - +.xxxassfuck.com
     - +.eskimotube.com
     - +.eslite.com
     - +.esm.run
@@ -8858,9 +8864,9 @@ payload:
     - +.esopworld.com
     - +.esp32.com
     - +.esp8266.com
-    - +.xxxaporn.com
+    - +.xxxassfuck.com
     - +.esperanzagomez.org
-    - +.xxx4hindi.com
+    - +.xxxaporn.com
     - +.espn.com
     - +.espn.net
     - +.espncdn.com
@@ -8875,10 +8881,10 @@ payload:
     - +.esrt.space
     - +.esrt.tech
     - +.esrt.website
-    - +.xxx2023.com
+    - +.xxx4hindi.com
     - +.estudiopenthouse.com
     - +.esurance.com
-    - +.xxx2022.com
+    - +.xxx2023.com
     - +.etherdelta.com
     - +.ethereum.foundation
     - +.ethereum.org
@@ -8887,14 +8893,14 @@ payload:
     - +.etherscan.io
     - +.etizer.org
     - +.etna.ai
-    - +.xxx18teen.net
+    - +.xxx2022.com
     - +.etokki.com
+    - +.xxx18teen.net
     - +.xxx18.uno
-    - +.xxx.xxx
     - +.etradebook.ru
     - +.etsy.com
     - +.ettoday.net
-    - +.xxx.com
+    - +.xxx.xxx
     - +.etviet.com
     - +.etvonline.hk
     - +.etwealth.com
@@ -8936,7 +8942,7 @@ payload:
     - +.evrofinance.ru
     - +.evropaelire.org
     - +.evschool.net
-    - +.xxx-ways.com
+    - +.xxx.com
     - +.eworld.com
     - +.exacttarget.com
     - +.exascale-tech.com
@@ -8948,7 +8954,7 @@ payload:
     - +.exgfvideos.xxx
     - +.exgirlfriendmarket.com
     - +.exhentai.org
-    - +.xxx-videos.tv
+    - +.xxx-ways.com
     - +.eximbank.ru
     - +.exiporn.com
     - +.exmo.com
@@ -9292,23 +9298,23 @@ payload:
     - +.falundafa-nc.org
     - +.falundafa-pa.net
     - +.falundafa.org
-    - +.xxx-video.cfd
+    - +.xxx-videos.tv
     - +.falundafaindia.org
     - +.falundafamuseum.org
     - +.falungong.club
     - +.falunhr.org
     - +.faluninfo.net
     - +.fameregistry.com
-    - +.xxx-porn.info
+    - +.xxx-video.cfd
     - +.family-sex.me
     - +.family-simulator.io
+    - +.xxx-porn.info
     - +.xxx-porn-tube.com
-    - +.xxx-porn-fuck.com
     - +.familyds.com
     - +.familyds.net
     - +.familyds.org
+    - +.xxx-porn-fuck.com
     - +.xxx-files.org
-    - +.xxx-fap.com
     - +.familypies.net
     - +.familyporn.tv
     - +.familypornhd.com
@@ -9399,14 +9405,14 @@ payload:
     - +.farfetch.com
     - +.farfetch.net
     - +.faronics.ca
-    - +.xxx-com.cfd
+    - +.xxx-fap.com
     - +.faronics.com
+    - +.xxx-com.cfd
     - +.xxx-av.com
-    - +.xxvids.net
     - +.faronics.eu
     - +.faronics.tech
     - +.faronicslabs.com
-    - +.xxvideoss.org
+    - +.xxvids.net
     - +.faronicswise.com
     - +.fasebokk.com
     - +.fasebook.com
@@ -9518,7 +9524,7 @@ payload:
     - +.feeder.co
     - +.feedherfuckher.com
     - +.feedly.com
-    - +.xxvideos.xxx
+    - +.xxvideoss.org
     - +.feedx.net
     - +.feelssh.com
     - +.feet9.com
@@ -9580,7 +9586,7 @@ payload:
     - +.ficgs.com
     - +.ficmania.com
     - +.fictionmania.tv
-    - +.xxvideo.mobi
+    - +.xxvideos.xxx
     - +.fifastreet.com
     - +.fifastreet3.com
     - +.fifthns.com
@@ -9597,8 +9603,8 @@ payload:
     - +.filmeporno.blog
     - +.filmeporno.xxx
     - +.filmesdesexo.blog
+    - +.xxvideo.mobi
     - +.xxu.mobi
-    - +.xxnxx-sex.com
     - +.filmespornos.net
     - +.filmporno.it
     - +.filmsexeporno.com
@@ -9634,12 +9640,12 @@ payload:
     - +.finevids.xxx
     - +.finish.at
     - +.finish.bg
+    - +.xxnxx-sex.com
     - +.xxnxx-porn.com
     - +.xxnx.rest
     - +.xxmovz.com
     - +.xxiqiyiavxx.buzz
     - +.xxindianporn.com
-    - +.xxgasm.com
     - +.finish.de
     - +.finish.es
     - +.finish.fr
@@ -9652,14 +9658,14 @@ payload:
     - +.finish.si
     - +.finish.sk
     - +.finisharabia.com
-    - +.xxfbiaa.xyz
+    - +.xxgasm.com
     - +.finishdishwashing.ca
     - +.finishdishwashing.com
     - +.finishinfo.be
     - +.finishinfo.cl
     - +.finishinfo.com
+    - +.xxfbiaa.xyz
     - +.xxeronetxx.info
-    - +.xxbrits.com
     - +.finishinfo.cz
     - +.finishinfo.fi
     - +.finishinfo.it
@@ -9691,18 +9697,18 @@ payload:
     - +.fireside.fm
     - +.firesidegatherings.com
     - +.firestone.cl
+    - +.xxbrits.com
     - +.xxbook.cc
     - +.xxbay.com
     - +.xx9.app
     - +.xx.net
-    - +.xx-map.com
     - +.firestonebpco.com
     - +.firestonecomercial.cl
+    - +.xx-map.com
     - +.xwbo.com
     - +.xvxxtube.com
     - +.xvxx.stream
     - +.xvirtual.com
-    - +.xvinlink.com
     - +.firestonecompleteautocare.com
     - +.firestonedrivestore.com
     - +.firestoneip.com
@@ -9719,7 +9725,7 @@ payload:
     - +.firstns.cc
     - +.firstpelvicexam.com
     - +.firstpost.com
-    - +.xvidzz.com
+    - +.xvinlink.com
     - +.firstrade.com
     - +.fish.audio
     - +.fishmpegs.com
@@ -9738,7 +9744,7 @@ payload:
     - +.flashtranny.com
     - +.flatandfuckedmilfs.com
     - +.flathub.org
-    - +.xvidios.xxx
+    - +.xvidzz.com
     - +.flatpak.org
     - +.flatt.tech
     - +.flclashx.app
@@ -9862,7 +9868,7 @@ payload:
     - +.forthethrone.com
     - +.fortnite.com
     - +.fortuneinsight.com
-    - +.xvidios.blog
+    - +.xvidios.xxx
     - +.forza.net
     - +.forzamotorsport.net
     - +.forzaracingchampionship.com
@@ -10016,8 +10022,9 @@ payload:
     - +.foxsports-world.com
     - +.foxsports.cl
     - +.foxsports.co
-    - +.xvideoz.win
+    - +.xvidios.blog
     - +.foxsports.com
+    - +.xvideoz.win
     - +.xvideostravestis.xxx
     - +.xvideosnovinhas.com
     - +.xvideosnovinha.com
@@ -10028,11 +10035,10 @@ payload:
     - +.xvideosbrasil.com
     - +.xvideosamadoras.com
     - +.xvideos3.com
-    - +.xvideos2.com
     - +.foxsports.gt
     - +.foxsports.info
     - +.foxsports.net
-    - +.xvideos.red
+    - +.xvideos2.com
     - +.foxsports.pe
     - +.foxsports.sv
     - +.foxsports.uy
@@ -10050,7 +10056,7 @@ payload:
     - +.foxsub.com
     - +.foxsuper6.com
     - +.foxtel.com
-    - +.xvideos.la
+    - +.xvideos.red
     - +.foxtelevisionstations.com
     - +.foxtube.com
     - +.foxtv.com
@@ -10088,7 +10094,7 @@ payload:
     - +.free-wap-tube.com
     - +.free-xxx-porn.org
     - +.free.bg
-    - +.xvideos.es
+    - +.xvideos.la
     - +.free00.com
     - +.free18.net
     - +.free64all.com
@@ -10170,7 +10176,7 @@ payload:
     - +.freetibetanheroes.org
     - +.freetribe.me
     - +.freeuseporn.com
-    - +.xvideos.com
+    - +.xvideos.es
     - +.freevpn.me
     - +.freewallpaper4.me
     - +.freewechat.com
@@ -10218,8 +10224,8 @@ payload:
     - +.fsdn.com
     - +.fse.tv
     - +.fsmone.com
+    - +.xvideos.com
     - +.xvideos.co
-    - +.xvideos.blog
     - +.fssta.com
     - +.fstopimages.com
     - +.ft.com
@@ -10230,10 +10236,10 @@ payload:
     - +.ftiecla.com
     - +.ftop.ru
     - +.ftopx.com
-    - +.xvideos-xxxx.com
+    - +.xvideos.blog
     - +.ftvgirls.com
     - +.ftvmilfs.com
-    - +.xvideos-porn-video.com
+    - +.xvideos-xxxx.com
     - +.ftx.com
     - +.fu62.vip
     - +.fuchsia.dev
@@ -10266,8 +10272,8 @@ payload:
     - +.fuhouse.club
     - +.fujinkoron.jp
     - +.fujossy.jp
+    - +.xvideos-porn-video.com
     - +.xvideos-india.com
-    - +.xvideos-dl.top
     - +.fukzr1.cc
     - +.fulanax.com
     - +.fuli-wangzhan.com
@@ -10386,9 +10392,9 @@ payload:
     - +.g.dev
     - +.g.page
     - +.g0v.social
-    - +.xvideos-cdn.com
+    - +.xvideos-dl.top
     - +.g6hentai.com
-    - +.xvideos-ar.com
+    - +.xvideos-cdn.com
     - +.gab.com
     - +.gabocorp.com
     - +.gacebook.com
@@ -10411,18 +10417,18 @@ payload:
     - +.game-repack.site
     - +.gameapps.hk
     - +.gamebanana.com
-    - +.xvideoporno.tv
+    - +.xvideos-ar.com
     - +.gamebeforethegame.com
     - +.gamebiz.jp
     - +.gamebusiness.jp
-    - +.xvideo2.org
+    - +.xvideoporno.tv
     - +.gamemeca.com
     - +.gameon-masters.com
-    - +.xvideo1.org
+    - +.xvideo2.org
     - +.gamepass.com
     - +.gamepedia.com
+    - +.xvideo1.org
     - +.xvideo.run
-    - +.xvideo.org
     - +.gameroom.com
     - +.gamerotic.com
     - +.gamesathletes.com
@@ -10436,7 +10442,7 @@ payload:
     - +.gametap.com
     - +.gameuxmasterguide.com
     - +.gamewtb.com
-    - +.xvideo.com
+    - +.xvideo.org
     - +.gaming-notebooks.com
     - +.gamma.app
     - +.gandhara.ru
@@ -10452,8 +10458,8 @@ payload:
     - +.gaoming.net
     - +.gaopi.net
     - +.gaozs18.buzz
+    - +.xvideo.com
     - +.xvideo-jp.com
-    - +.xvedo.net
     - +.garena.com
     - +.garena.live
     - +.garena.my
@@ -10478,7 +10484,7 @@ payload:
     - +.gateio.live
     - +.gateio.services
     - +.gateway.dev
-    - +.xvds.tv
+    - +.xvedo.net
     - +.gatewaytorussia.ru
     - +.gather.com
     - +.gauleporno.xxx
@@ -10526,7 +10532,7 @@ payload:
     - +.gaytube.com
     - +.gayvl.net
     - +.gaywatch.com
-    - +.xvbelink.com
+    - +.xvds.tv
     - +.gazotube.com
     - +.gazounabi.com
     - +.gazprombank.com
@@ -10534,11 +10540,11 @@ payload:
     - +.gazprombank.ru
     - +.gaztransbank.ru
     - +.gb.ru
-    - +.xv1.monster
+    - +.xvbelink.com
     - +.123videos.tv
     - +.gbnews.uk
     - +.gbxml.net
-    - +.xv-ru.com
+    - +.xv1.monster
     - +.gcdn.co
     - +.gcld-line.com
     - +.gclubs.com
@@ -10575,11 +10581,11 @@ payload:
     - +.geeksquadprotectionplan.org
     - +.geeksquadservices.org
     - +.geeksquadwebroot.org
+    - +.xv-ru.com
     - +.xujan.com
     - +.xuite.net
-    - +.xuehua.us
     - +.geforce.com
-    - +.xuchao.org
+    - +.xuehua.us
     - +.geilegratisporno.com
     - +.geileomas.com
     - +.geinoueroch.com
@@ -10587,12 +10593,12 @@ payload:
     - +.gekkan-bushi.com
     - +.gelbooru.com
     - +.gelbooru.me
-    - +.xuchao.net
+    - +.xuchao.org
     - +.gemfire.net
     - +.gemfury.com
     - +.gemini.com
     - +.gemma.ai
-    - +.xu97.vip
+    - +.xuchao.net
     - +.genbank.ru
     - +.gencraft.com
     - +.gendai.net
@@ -10626,7 +10632,7 @@ payload:
     - +.gerritcodereview.com
     - +.gesoten.com
     - +.get.app
-    - +.xtubezoo.com
+    - +.xu97.vip
     - +.get.dev
     - +.get.how
     - +.get.new
@@ -10676,13 +10682,13 @@ payload:
     - +.gettyimages.be
     - +.gettyimages.ca
     - +.gettyimages.ch
+    - +.xtubezoo.com
     - +.xtubebdsm.com
     - +.xtube.com
-    - +.xtracloud.net
     - +.gettyimages.com
+    - +.xtracloud.net
     - +.xtom.us
     - +.xtom.social
-    - +.xtom.sg
     - +.gettyimages.de
     - +.gettyimages.dk
     - +.gettyimages.es
@@ -10847,11 +10853,11 @@ payload:
     - +.globalsign.be
     - +.globalsign.ch
     - +.globalsign.cloud
+    - +.xtom.sg
     - +.xtom.nl
     - +.xtom.jp
     - +.xtom.hk
     - +.xtom.ee
-    - +.xtom.de
     - +.globalsign.es
     - +.globalsign.eu
     - +.globalsign.fr
@@ -10862,12 +10868,12 @@ payload:
     - +.globalvoicesonline.org
     - +.globalvpn.net
     - +.globo.com
-    - +.xtom.com
+    - +.xtom.de
     - +.globoplay.com
+    - +.xtom.com
     - +.xtom.au
     - +.xtegvk.xyz
     - +.xtapes.to
-    - +.xt.pub
     - +.gloporn.com
     - +.gloryholeswallow.com
     - +.gloryofheracles.com
@@ -10896,7 +10902,7 @@ payload:
     - +.gmo-pg.com
     - +.gmo-ps.com
     - +.gmo-rakurakuhp.jp
-    - +.xt.com
+    - +.xt.pub
     - +.gmo-research.ai
     - +.gmo-sol.jp
     - +.gmo-vp.com
@@ -10913,7 +10919,7 @@ payload:
     - +.gmp4.com
     - +.gnai-dh.sbs
     - +.gnailapp.sbs
-    - +.xsz-av.com
+    - +.xt.com
     - +.gnews.org
     - +.gnom-cham.com
     - +.gnome.org
@@ -10963,16 +10969,16 @@ payload:
     - +.gogocdn.net
     - +.gogole.com
     - +.gogotaku.info
-    - +.xsvod.xyz
+    - +.xsz-av.com
     - +.gohentai.net
     - +.goicq.org
-    - +.xstas.biz
+    - +.xsvod.xyz
     - +.golang.com
     - +.golang.net
     - +.golang.org
     - +.gold-gay.com
     - +.goldbetsports.com
-    - +.xslist.org
+    - +.xstas.biz
     - +.golden-ages.org
     - +.goldeneyevault.com
     - +.goldenfrog.com
@@ -10994,7 +11000,7 @@ payload:
     - +.gonzo-movies.com
     - +.gonzo.com
     - +.goo.gl
-    - +.xskywalker.com
+    - +.xslist.org
     - +.gooblox.com
     - +.good-apps.jp
     - +.good-gay.com
@@ -11048,6 +11054,7 @@ payload:
     - +.google.cl
     - +.google.cm
     - +.google.co
+    - +.xskywalker.com
     - +.xsijishe.net
     - +.xsijishe.com
     - +.xshr.online
@@ -11071,8 +11078,8 @@ payload:
     - +.xoteens.com
     - +.xoomcom.com
     - +.xoom.us
-    - +.xoom.io
     - +.google.com
+    - +.xoom.io
     - +.xoom.com
     - +.xoom-experience.com
     - +.xomfsp.xyz
@@ -11130,7 +11137,6 @@ payload:
     - +.xn--vuqv2cf7wzyig79c.com
     - +.xn--urs05q.jp
     - +.xn--uis44a.xn--j6w193g
-    - +.xn--uis17aj9kmuf.com
     - +.google.cv
     - +.google.cz
     - +.google.de
@@ -11163,7 +11169,7 @@ payload:
     - +.google.iq
     - +.google.is
     - +.google.it
-    - +.xn--ubt498knmf.com
+    - +.xn--uis17aj9kmuf.com
     - +.google.je
     - +.google.jo
     - +.google.kg
@@ -11243,7 +11249,7 @@ payload:
     - +.googlechinawebmaster.com
     - +.googlecode.com
     - +.googlecommerce.com
-    - +.xn--u2u927b.com
+    - +.xn--ubt498knmf.com
     - +.googledanmark.com
     - +.googledomains.com
     - +.googledrive.com
@@ -11331,10 +11337,10 @@ payload:
     - +.gpb.ru
     - +.gpstatic.com
     - +.gpstheseries.com
-    - +.xn--tkry91n.com
+    - +.xn--u2u927b.com
     - +.gputechconf.com
+    - +.xn--tkry91n.com
     - +.xn--tiq30f9x7a5ym3tz.com
-    - +.xn--sjqr38j.com
     - +.gputechconf.eu
     - +.gputechconf.in
     - +.gputechconf.jp
@@ -11351,7 +11357,7 @@ payload:
     - +.grammaly.com
     - +.grandepornogratis.com
     - +.grandfuckauto.xxx
-    - +.xn--sgt856gbjl.cc
+    - +.xn--sjqr38j.com
     - +.grannygetsafacial.com
     - +.grannylister.com
     - +.grannylovesbbc.com
@@ -11373,7 +11379,7 @@ payload:
     - +.grapheneos.page
     - +.grapheneos.social
     - +.graphengine.io
-    - +.xn--ruq8a011kt6y.xn--hxt814e
+    - +.xn--sgt856gbjl.cc
     - +.graphql.org
     - +.gravatar.com
     - +.gravitytank.com
@@ -11381,7 +11387,7 @@ payload:
     - +.greasyfork.org
     - +.greatergothammini.com
     - +.greatfire.org
-    - +.xn--r8jwklh769hk43amcfoyl3z3a.com
+    - +.xn--ruq8a011kt6y.xn--hxt814e
     - +.greatfirevpn.com
     - +.greatfirewallofchina.org
     - +.greatgame.asia
@@ -11389,7 +11395,7 @@ payload:
     - +.green-box-tv.com
     - +.greenbean.media
     - +.greenbuildingstudio.com
-    - +.xn--r8jwklh769h2mc880dk1o431a.com
+    - +.xn--r8jwklh769hk43amcfoyl3z3a.com
     - +.greenlakeaas.com
     - +.greenlakehybridcloud.com
     - +.greenpeace.org
@@ -11405,7 +11411,7 @@ payload:
     - +.groq.com
     - +.ground.news
     - +.group-ib.ae
-    - +.xn--qoq462m.com
+    - +.xn--r8jwklh769h2mc880dk1o431a.com
     - +.group-ib.com
     - +.group-ib.de
     - +.group-ib.eu
@@ -11423,14 +11429,14 @@ payload:
     - +.gsccdn.com
     - +.gsearch.media
     - +.gshow.com
-    - +.0plkijj.vip
+    - +.xn--qoq462m.com
     - +.gslink.us
     - +.gsrc.io
     - +.gstatic-cn.com
     - +.gstatic.com
     - +.gsuite.com
     - +.gt536.top
-    - +.xn--q41am8x.com
+    - +.0plkijj.vip
     - +.gtricks.com
     - +.gtv.org
     - +.gtv1.org
@@ -11439,12 +11445,12 @@ payload:
     - +.gu-web.net
     - +.guaguass.com
     - +.guambmw.com
-    - +.xn--pssu7cz8nr8ibkx1e8a.xn--j6w193g
+    - +.xn--q41am8x.com
     - +.guangming.org
     - +.guaranitermal.com
     - +.guardarian.com
     - +.guardianapis.com
-    - +.xn--pssu7cv61af44b.xn--j6w193g
+    - +.xn--pssu7cz8nr8ibkx1e8a.xn--j6w193g
     - +.guardianproject.info
     - +.123dmake.com
     - +.gucci.com
@@ -11452,12 +11458,12 @@ payload:
     - +.guccitimeless.com
     - +.123ddoodler.com
     - +.guifw.xyz
+    - +.xn--pssu7cv61af44b.xn--j6w193g
     - +.xn--pssu7cv61af44b.hk
-    - +.xn--pssu7ci3q5oge0ai91q.xn--j6w193g
     - +.guishan.org
     - +.gumroad.com
     - +.gumtree.sg
-    - +.xn--pssu7ci2j23mp9ny48b.xn--j6w193g
+    - +.xn--pssu7ci3q5oge0ai91q.xn--j6w193g
     - +.gunsamerica.com
     - +.guo.media
     - +.guochantube.com
@@ -11467,7 +11473,7 @@ payload:
     - +.guysnightlife.com
     - +.gv.com
     - +.gvlib.com
-    - +.xn--pssu7ci2j23mp9ny48b.hk
+    - +.xn--pssu7ci2j23mp9ny48b.xn--j6w193g
     - +.gvt0.com
     - +.gvt1-cn.com
     - +.gvt1.com
@@ -11493,7 +11499,7 @@ payload:
     - +.h-doujinshi.xyz
     - +.h-flash.com
     - +.h-moe.com
-    - +.xn--pearsonenespaol-brb.com
+    - +.xn--pssu7ci2j23mp9ny48b.hk
     - +.h-webtoon.com
     - +.h0930.com
     - +.h18ani1.vip
@@ -11504,7 +11510,7 @@ payload:
     - +.habr.com
     - +.habrastorage.org
     - +.hackasaurus.org
-    - +.xn--p8j9a0d9c9a.xn--q9jyb4c
+    - +.xn--pearsonenespaol-brb.com
     - +.hackerfacebook.com
     - +.hackerguardian.com
     - +.hackfacebook.com
@@ -11538,12 +11544,12 @@ payload:
     - +.haitenjp.com
     - +.haiwaikan.com
     - +.hakaru.ai
-    - +.xn--oiq.cc
+    - +.xn--p8j9a0d9c9a.xn--q9jyb4c
     - +.half.com
     - +.half.tv
     - +.halfcanada.com
     - +.halfjapan.com
-    - +.xn--noss43i.com
+    - +.xn--oiq.cc
     - +.halvacard.ru
     - +.hami-mod.buzz
     - +.hamsterfucktube.com
@@ -11562,16 +11568,16 @@ payload:
     - +.hanime1.me
     - +.hanimeone.me
     - +.hanr-bao.mom
-    - +.xn--ngstr-lra8j.com
+    - +.xn--noss43i.com
     - +.hao21.xyz
     - +.hao62.xyz
     - +.haori888.com
     - +.haplorrhini.com
     - +.happ.info
     - +.happ.su
-    - +.xn--mtswd61ejxq.com
+    - +.xn--ngstr-lra8j.com
     - +.happymeal.com
-    - +.xn--mts47c3w9b1qr.net
+    - +.xn--mtswd61ejxq.com
     - +.happymealdigital.com
     - +.happysrv.de
     - +.hardcore-sex-filme.com
@@ -11583,12 +11589,12 @@ payload:
     - +.harperacademic.com
     - +.harperapps.com
     - +.harpercollins.ca
+    - +.xn--mts47c3w9b1qr.net
     - +.xn--kput3imi374g.xn--hxt814e
-    - +.xn--kcrv3utim32hx9f6qe.com
     - +.harpercollins.com
-    - +.0rz.tw
+    - +.xn--kcrv3utim32hx9f6qe.com
     - +.harpercollinsadvantage.com
-    - +.xn--i2ru8q2qg.com
+    - +.0rz.tw
     - +.harpercollinschristian.com
     - +.harpercollinsspeakersbureau.com
     - +.hashflow.com
@@ -11615,7 +11621,7 @@ payload:
     - +.hbo.ba
     - +.hbo.bg
     - +.hbo.com
-    - +.xn--hxtr4rozx.xn--czr694b
+    - +.xn--i2ru8q2qg.com
     - +.hbo.cz
     - +.hbo.eu
     - +.hbo.hr
@@ -11631,7 +11637,7 @@ payload:
     - +.hboasia.com
     - +.hboenterprises.com
     - +.hboespana.com
-    - +.xn--hhr917d3fecva.xyz
+    - +.xn--hxtr4rozx.xn--czr694b
     - +.hbogo.com
     - +.hbogo.cz
     - +.hbogo.eu
@@ -11648,7 +11654,7 @@ payload:
     - +.hbolacontent.net
     - +.hbolaunchpad.com
     - +.hbomailman.com
-    - +.xn--hckl3e1e8a8ajin0czf.net
+    - +.xn--hhr917d3fecva.xyz
     - +.hbomax.com
     - +.hbomax.eu
     - +.hbomaxcdn.com
@@ -11723,7 +11729,7 @@ payload:
     - +.hec.su
     - +.hecaitou.net
     - +.hechaji.com
-    - +.xn--hb4aw0g.com
+    - +.xn--hckl3e1e8a8ajin0czf.net
     - +.hegre-art.com
     - +.hegre.com
     - +.heiguab.top
@@ -11761,8 +11767,8 @@ payload:
     - +.hentai-gif-anime.com
     - +.hentai-img.com
     - +.hentai-moon.com
+    - +.xn--hb4aw0g.com
     - +.xn--h1ao.site
-    - +.xn--gtvz22d.xn--hxt814e
     - +.hentai-vostfr.net
     - +.hentai.desi
     - +.hentai.game
@@ -11849,7 +11855,7 @@ payload:
     - +.hentaiprn.com
     - +.hentaiprno.com
     - +.hentaipros.com
-    - +.xn--gtvz22d.wang
+    - +.xn--gtvz22d.xn--hxt814e
     - +.hentairead.com
     - +.hentairead.info
     - +.hentairead.vip
@@ -11890,7 +11896,7 @@ payload:
     - +.henti-night.com
     - +.heptio.com
     - +.heqinglian.net
-    - +.xn--gtvq61aiijy0b.xn--hxt814e
+    - +.xn--gtvz22d.wang
     - +.hereistheporn.com
     - +.herexxx.com
     - +.heritage.org
@@ -11919,10 +11925,10 @@ payload:
     - +.hewlett-packard.asia
     - +.hewlett-packard.ch
     - +.hewlett-packard.co
+    - +.xn--gtvq61aiijy0b.xn--hxt814e
     - +.xn--gogl-1nd42e.com
     - +.xn--gogl-0nd52e.com
     - +.xn--gmq92kd2rm1kx34a.com
-    - +.xn--gmq348bujlxrb.com
     - +.hewlett-packard.jp
     - +.hewlett-packard.mobi
     - +.hewlettpackard.enterprises
@@ -11976,11 +11982,11 @@ payload:
     - +.highrockmedia.com
     - +.hightopnikes.com
     - +.highwirepress.com
-    - +.xn--ggle-55da.com
+    - +.xn--gmq348bujlxrb.com
     - +.hihigv.com
     - +.hiitch.com
     - +.hikinggfw.org
-    - +.xn--flw351e.com
+    - +.xn--ggle-55da.com
     - +.hilostripper.com
     - +.himalaya.exchange
     - +.himalayan-foundation.org
@@ -11991,7 +11997,7 @@ payload:
     - +.hinet.net
     - +.hiporn.net
     - +.hippyhillscomix.com
-    - +.0x0.st
+    - +.xn--flw351e.com
     - +.historylines.net
     - +.historyofdota.com
     - +.historyofdota.net
@@ -12008,13 +12014,13 @@ payload:
     - +.hjb246.top
     - +.hjb7e9.top
     - +.hk-pub.com
+    - +.0x0.st
     - +.xn--fiqs8sxootzz.xn--hxt814e
     - +.xn--fiq80y3xbiwrs0kiu9d.xn--j6w193g
-    - +.xn--fiq80y3xbiwrs0kiu9d.hk
     - +.hk01.com
     - +.hk1lib.org
     - +.hkbigman.net
-    - +.xn--fiq80y3xbiwr.xn--j6w193g
+    - +.xn--fiq80y3xbiwrs0kiu9d.hk
     - +.hkbn.net
     - +.hkbnes.net
     - +.hkbookcity.com
@@ -12025,7 +12031,7 @@ payload:
     - +.hkcitycreation.com
     - +.hkcnews.com
     - +.hkcoc.com
-    - +.xn--fiq80y3xbiwr.hk
+    - +.xn--fiq80y3xbiwr.xn--j6w193g
     - +.hkcourtnews.com
     - +.hkcsl.com
     - +.hkdc.us
@@ -12043,7 +12049,7 @@ payload:
     - +.hkgolden.media
     - +.hkgpao.com
     - +.hkheadline.com
-    - +.xn--fiq80y.xn--j6w193g
+    - +.xn--fiq80y3xbiwr.hk
     - +.hkmap.live
     - +.hkong.hk
     - +.hkopentv.com
@@ -12080,17 +12086,17 @@ payload:
     - +.hochi.news
     - +.hochu.tv
     - +.hoes.com
+    - +.xn--fiq80y.xn--j6w193g
     - +.xn--fiq80y.hk
     - +.xn--e1aigb.xn--p1ai
     - +.xn--e1adjldbbpv.xn--90ais
     - +.xn--e1aapchhekkk.xn--p1ai
     - +.xn--d4ty0ojsqzfd.com
-    - +.xn--d1acpjx3f.xn--p1ai
     - +.hola.com
     - +.hola.org
     - +.holaporno.xxx
     - +.holdemstripem.com
-    - +.xn--d1abkf4ap.fun
+    - +.xn--d1acpjx3f.xn--p1ai
     - +.holloporn.com
     - +.hollyrandall.com
     - +.hololens.com
@@ -12106,7 +12112,7 @@ payload:
     - +.homeboxoffice.com
     - +.homecredit.ru
     - +.homedepot-static.com
-    - +.jitsi.org
+    - +.homedepot.com
     - +.homefuckingmovies.com
     - +.homegrownfreaks.net
     - +.homemade-porn-video.com
@@ -12125,7 +12131,7 @@ payload:
     - +.homesexmade.com
     - +.homestylerapp.com
     - +.homestylernews.com
-    - +.xn--czq75pvv1aj5c.org
+    - +.xn--d1abkf4ap.fun
     - +.hominis.media
     - +.homo.xxx
     - +.honestpornreviews.com
@@ -12135,7 +12141,7 @@ payload:
     - +.hongkongdoll.tv
     - +.hongkongdollvideo.org
     - +.hongkongfp.com
-    - +.0xxx.ws
+    - +.xn--czq75pvv1aj5c.org
     - +.hongzhi.li
     - +.honkaiimpact3.com
     - +.honkaistarrail.com
@@ -12177,7 +12183,7 @@ payload:
     - +.horsedicks.net
     - +.horsemecum.com
     - +.horseporn.tv
-    - +.1-account.com
+    - +.0xxx.ws
     - +.hostborneo.org
     - +.hostloc.com
     - +.hot-arab-films.com
@@ -12247,7 +12253,7 @@ payload:
     - +.housingcdn.com
     - +.howfuck.me
     - +.howtoforge.com
-    - +.xn--cck4d8b3009a.com
+    - +.1-account.com
     - +.howtohackfacebook-account.com
     - +.hoxx.com
     - +.hoy.tv
@@ -12407,6 +12413,7 @@ payload:
     - +.hsbc.am
     - +.hsbc.bm
     - +.hsbc.ca
+    - +.xn--cck4d8b3009a.com
     - +.xn--c1acbl2abdlkab1og.xn--p1ai
     - +.xn--b1aechhj6bof8g5a.site
     - +.xn--av-o44ep1d.com
@@ -12414,8 +12421,8 @@ payload:
     - +.xn--9pr62r24a.com
     - +.xn--9kr7l.com
     - +.xn--9iqy04a7fi01l.com
-    - +.xn--90wwvt03e.com
     - +.hsbc.com
+    - +.xn--90wwvt03e.com
     - +.xn--90aifd0azb.xn--p1acf
     - +.xn--90aifd0az.shop
     - +.xn--90aefb9d.xn--p1ai
@@ -12432,13 +12439,12 @@ payload:
     - +.xn--80aafgovrgbc7am.xn--p1ai
     - +.xn--80aaeib8abrryx4k.xn--p1ai
     - +.xn--80aaafbpzn5blfby1p.xn--p1ai
-    - +.xn--80a9a4b.xn--p1ai
     - +.hsbc.de
     - +.hsbc.fr
     - +.hsbc.lk
     - +.hsbc.net
     - +.hsbc.uk
-    - +.xn--7hv594h.com
+    - +.xn--80a9a4b.xn--p1ai
     - +.hsbcinnovationbanking.com
     - +.hsbcnet.com
     - +.hsbcprivatebank.com
@@ -12455,11 +12461,11 @@ payload:
     - +.hsmworks.com
     - +.hsmxpress.com
     - +.hsselite.com
-    - +.xn--74q434dwff.net
+    - +.xn--7hv594h.com
     - +.hsxsp1.buzz
     - +.hsyy.vip
     - +.ht.ly
-    - +.xn--74q434dwff.com
+    - +.xn--74q434dwff.net
     - +.htkou.net
     - +.htl.li
     - +.htlvbooks.com
@@ -12492,14 +12498,14 @@ payload:
     - +.huaxinvip.top
     - +.huayuworld.org
     - +.hubblephone.com
-    - +.xn--74q035i.xn--hxt814e
+    - +.xn--74q434dwff.com
     - +.hudson.org
     - +.huffingtonpost.ca
+    - +.xn--74q035i.xn--hxt814e
     - +.xn--6eup7j.net
-    - +.xn--6eup7j.com
     - +.huffingtonpost.com
+    - +.xn--6eup7j.com
     - +.xn--4vq477m.com
-    - +.xn--4vq475g.com
     - +.huffingtonpost.de
     - +.huffingtonpost.es
     - +.huffingtonpost.fr
@@ -12582,14 +12588,14 @@ payload:
     - +.hutianyi.net
     - +.hutpromos.com
     - +.hva.im
-    - +.xn--4gq171p.com
+    - +.xn--4vq475g.com
     - +.hwgo.com
     - +.hwslabs.com
     - +.hxcsxs.pro
     - +.hxdoll.com
     - +.hxwk.org
     - +.hxxn12.top
-    - +.xn--3et96bj49ahpq.com
+    - +.xn--4gq171p.com
     - +.hybrid-analysis.com
     - +.hydrogenaud.io
     - +.hyper.is
@@ -12611,12 +12617,12 @@ payload:
     - +.i-cablecomm.com
     - +.i-o-u.info
     - +.i-scmp.com
+    - +.xn--3et96bj49ahpq.com
     - +.xn--2vxsp6vi4j.com
-    - +.xn--205-4g6em5t.com
     - +.i.org
     - +.i234.me
     - +.i2p2.de
-    - +.xn--204-4g6em5t.com
+    - +.xn--205-4g6em5t.com
     - +.i818hk.com
     - +.i91dz.com
     - +.iaablog.com
@@ -12635,12 +12641,12 @@ payload:
     - +.ibeatsbydre.cc
     - +.ibeatsbydre.com
     - +.ibkr.ca
+    - +.xn--204-4g6em5t.com
     - +.xn--203-4g6em5t.com
-    - +.xn--202-4g6em5t.com
     - +.ibkr.com
+    - +.xn--202-4g6em5t.com
     - +.xn--201-4g6em5t.com
     - +.xn--1jqvh729avzfcy2d8ummib.com
-    - +.xn--11xs86f.icu
     - +.ibkr.eu
     - +.ibkr.ie
     - +.ibkrguides.com
@@ -12651,7 +12657,7 @@ payload:
     - +.ibm.net
     - +.ibm.us
     - +.ibonedyourmom.com
-    - +.xn--096-4g6em5t.com
+    - +.xn--11xs86f.icu
     - +.ibook.com
     - +.ibook.eu
     - +.ibook.net
@@ -12659,17 +12665,17 @@ payload:
     - +.ibooksauthor.com
     - +.ibradome.com
     - +.ibvpn.com
-    - +.xn----otbzjdu.xn--p1ai
+    - +.xn--096-4g6em5t.com
     - +.icbcmoscow.ru
     - +.iccf.com
-    - +.xn----8sbwjbxyd.xn--p1ai
+    - +.xn----otbzjdu.xn--p1ai
     - +.icedrive.net
     - +.icegay.tv
     - +.icegaytube.tv
     - +.iceporn.com
     - +.iceporncasting.com
     - +.icevirtuallibrary.com
-    - +.xn----8sbkfzespdwig.xn--p1ai
+    - +.xn----8sbwjbxyd.xn--p1ai
     - +.ichigocandy.com
     - +.ichineseporn.com
     - +.icij.org
@@ -12755,7 +12761,7 @@ payload:
     - +.icqtoday.com
     - +.icqtutor.com
     - +.icqvideo.com
-    - +.xn----8sbeoy5bze.com
+    - +.xn----8sbkfzespdwig.xn--p1ai
     - +.icu-project.org
     - +.icuminside.com
     - +.idarkdoll.com
@@ -12768,7 +12774,7 @@ payload:
     - +.idecosoftware.ru
     - +.idelreal.org
     - +.identi.ca
-    - +.xn----8sbaroledu6bi7j.com
+    - +.xn----8sbeoy5bze.com
     - +.identrust.com
     - +.identrust.net
     - +.idiomconnection.com
@@ -12823,14 +12829,14 @@ payload:
     - +.ieeesystemscouncil.org
     - +.ieeeusa.org
     - +.ietf.org
+    - +.xn----8sbaroledu6bi7j.com
     - +.xn----8sbahiqzthbd0bn.xn--p1ai
-    - +.xn----7sbhmncai5a0arm7c1e.xn--p1ai
     - +.ifastcorp.com
+    - +.xn----7sbhmncai5a0arm7c1e.xn--p1ai
     - +.xn----7sbbamm1bv2bh7i.com
-    - +.xn----7sbbab6bregnh7b8if5b.com
     - +.ifastgb.com
     - +.ifastgp.com
-    - +.xn----7sbabae2a0bnvtsfr4loc.com
+    - +.xn----7sbbab6bregnh7b8if5b.com
     - +.ifastnetwork.com
     - +.ifasttv.com
     - +.ifcss.org
@@ -12867,7 +12873,7 @@ payload:
     - +.iicns.com
     - +.iijav.com
     - +.iina.io
-    - +.xn----7sbaba0dc6cdn7cxcj.com
+    - +.xn----7sbabae2a0bnvtsfr4loc.com
     - +.iirmll.com
     - +.ijavhd.com
     - +.ijavtorrent.com
@@ -12882,6 +12888,7 @@ payload:
     - +.ikea.ca
     - +.ikea.ch
     - +.ikea.cl
+    - +.xn----7sbaba0dc6cdn7cxcj.com
     - +.xn-----6kc7adj0c9esa.com
     - +.xmoviesforyou.com
     - +.xml-training-guide.com
@@ -12893,8 +12900,8 @@ payload:
     - +.xmalay.com
     - +.xmail.ru
     - +.xm.com
-    - +.xlydh.cc
     - +.ikea.com
+    - +.xlydh.cc
     - +.xlstudio.com
     - +.xlovecam.com
     - +.xlinkz.to
@@ -12917,7 +12924,6 @@ payload:
     - +.xingrz.me
     - +.xinggan77.vip
     - +.xing840.info
-    - +.xing66.life
     - +.ikea.cz
     - +.ikea.de
     - +.ikea.dk
@@ -12961,16 +12967,16 @@ payload:
     - +.ikea.sk
     - +.ikea.ua
     - +.ikea.us
-    - +.xing.com
+    - +.xing66.life
     - +.ikids.com
     - +.iknowthatgirl.com
     - +.ilbe.com
-    - +.xinfhw.com
+    - +.xing.com
     - +.ilhamtohtiinstitute.org
     - +.ilife.eu
     - +.ilife.gr
     - +.ilife.wang
-    - +.xindelu.com
+    - +.xinfhw.com
     - +.illgames.jp
     - +.illumination.com
     - +.illusion111.com
@@ -12998,7 +13004,7 @@ payload:
     - +.imac-apple.com
     - +.imac-applecomputer.com
     - +.imac.co
-    - +.xinaia-av.buzz
+    - +.xindelu.com
     - +.imac.com
     - +.imac.eu
     - +.imac.gr
@@ -13018,7 +13024,7 @@ payload:
     - +.imagepost.com
     - +.images-amazon.com
     - +.images-gaytube.com
-    - +.xin21.xyz
+    - +.xinaia-av.buzz
     - +.imageshack.com
     - +.imageshack.us
     - +.imagetwist.com
@@ -13036,7 +13042,7 @@ payload:
     - +.imdb.to
     - +.imessage.tv
     - +.img.ly
-    - +.xie56.xyz
+    - +.xin21.xyz
     - +.imgasd.com
     - +.imgbb.com
     - +.imgchili.net
@@ -13076,7 +13082,7 @@ payload:
     - +.inasian.club
     - +.inbox.ru
     - +.incestflix.com
-    - +.xiaxiaoqiang.net
+    - +.xie56.xyz
     - +.incestporn.xxx
     - +.incestvidz.com
     - +.incezt.net
@@ -13088,7 +13094,7 @@ payload:
     - +.ind.sh
     - +.indazn.com
     - +.indaznlab.com
-    - +.xiaoyaoge.xyz
+    - +.xiaxiaoqiang.net
     - +.independentoperatorcn.com
     - +.indexxx.com
     - +.india.com
@@ -13113,9 +13119,9 @@ payload:
     - +.indiatoday.in
     - +.indiemerch.com
     - +.indienudes.com
-    - +.xiaoshuobb.life
+    - +.xiaoyaoge.xyz
     - +.indonesiaporn.name
-    - +.xiaoou.tv
+    - +.xiaoshuobb.life
     - +.industrialtoys.com
     - +.infinitetoons.com
     - +.infinitetube.com
@@ -13124,13 +13130,13 @@ payload:
     - +.info-graf.fr
     - +.infocert.digital
     - +.infocert.it
+    - +.xiaoou.tv
     - +.xiaoou.io
-    - +.xiaomiflash.com
     - +.infoq.com
     - +.infoq.jp
     - +.informs.org
     - +.infosec.exchange
-    - +.xiaomi.eu
+    - +.xiaomiflash.com
     - +.infowars.com
     - +.infowarsmedia.com
     - +.infrapedia.com
@@ -13166,7 +13172,7 @@ payload:
     - +.inshot.com
     - +.inshotapp.com
     - +.inside-games.jp
-    - +.xiaoma.org
+    - +.xiaomi.eu
     - +.insidefilms.com
     - +.insidemacintosh.com
     - +.insideok.ru
@@ -13261,6 +13267,7 @@ payload:
     - +.intel.cl
     - +.intel.cm
     - +.intel.co
+    - +.xiaoma.org
     - +.xiaolan.me
     - +.xiaohu8.com
     - +.xiaohexie.com
@@ -13268,8 +13275,8 @@ payload:
     - +.xiaofu.me
     - +.xianjian.tw
     - +.xianir.xyz
-    - +.xiangrikui-app.com
     - +.intel.com
+    - +.xiangrikui-app.com
     - +.xhub.tv
     - +.xhreal5.com
     - +.xhpingcdn.com
@@ -13287,7 +13294,6 @@ payload:
     - +.xhamster.desi
     - +.xhamster.com
     - +.xh.video
-    - +.xh-porn.com
     - +.intel.cr
     - +.intel.cu
     - +.intel.cz
@@ -13424,17 +13430,17 @@ payload:
     - +.inteltechnologyprovider.com
     - +.intelvmwarecybersecurity.com
     - +.interactivebrokers.ca
+    - +.xh-porn.com
     - +.xgtdr.buzz
     - +.xgtd3.com
-    - +.xgsp.tv
     - +.interactivebrokers.com
+    - +.xgsp.tv
     - +.xgroovy.com
     - +.xgmyd.com
-    - +.xgirls.webcam
     - +.interactivebrokers.eu
     - +.interactivebrokers.ie
     - +.interactivesex.xxx
-    - +.xgaytube.tv
+    - +.xgirls.webcam
     - +.intercom.com
     - +.intercom.io
     - +.intercomassets.com
@@ -13454,7 +13460,7 @@ payload:
     - +.interseclab.org
     - +.intescort.com
     - +.intgram.com
-    - +.xgaytube.com
+    - +.xgaytube.tv
     - +.inthenameofconfuciusmovie.com
     - +.intimateinvasions.com
     - +.intporn.com
@@ -13462,9 +13468,9 @@ payload:
     - +.123dapp.com
     - +.intuit-gopayment.com
     - +.intuit.ca
-    - +.xgames.zone
+    - +.xgaytube.com
     - +.intuit.com
-    - +.xfxssr.me
+    - +.xgames.zone
     - +.intuit.fr
     - +.intuitaffiliate.com
     - +.intuitbenefits.com
@@ -13477,9 +13483,9 @@ payload:
     - +.inventor-certified.com
     - +.inventorfusion.com
     - +.inventorseries.com
-    - +.xfuckonline.com
+    - +.xfxssr.me
     - +.investing.com
-    - +.xfreehd.com
+    - +.xfuckonline.com
     - +.investpay.ru
     - +.invidio.us
     - +.invity.io
@@ -13499,15 +13505,15 @@ payload:
     - +.ip73.com
     - +.ipa-iphone.net
     - +.ipac.global
-    - +.xfockers.com
+    - +.xfreehd.com
     - +.ipad.de
     - +.ipad.host
     - +.ipad.wang
     - +.ipad3.com
     - +.ipadair.cl
     - +.ipadair.cm
+    - +.xfockers.com
     - +.xfinity.com
-    - +.xfemaledom.com
     - +.ipadair.fr
     - +.ipadair.hk
     - +.ipadair.ie
@@ -13515,20 +13521,20 @@ payload:
     - +.ipadair.tw
     - +.ipadaustralia.com
     - +.ipadmini.cm
-    - +.xfce.org
+    - +.xfemaledom.com
     - +.ipadmini.lk
     - +.ipadpro.buzz
     - +.ipdefenseforum.com
     - +.ipfire.org
     - +.ipfs-gateway.cloud
+    - +.xfce.org
     - +.xfantazy.com
     - +.xerotica.com
     - +.xeon.com
     - +.xenoblade.com
-    - +.xemales.com
     - +.ipfs.io
+    - +.xemales.com
     - +.xecce.com
-    - +.xdty.org
     - +.ipfs.tech
     - +.iphine.com
     - +.iphone-cd.com
@@ -13544,27 +13550,27 @@ payload:
     - +.iphone-zh.com
     - +.iphone.cm
     - +.iphone.com
+    - +.xdty.org
     - +.xdsummit.com
-    - +.xdporner.com
     - +.iphone.es
     - +.iphone.host
-    - +.xdir.vip
+    - +.xdporner.com
     - +.iphone.pt
     - +.iphone.rs
     - +.iphone.ru
     - +.iphone.wang
     - +.iphone4.com
-    - +.xdh999.one
+    - +.xdir.vip
     - +.iphone4hongkong.com
     - +.iphone4s.com
     - +.iphone5.com
     - +.iphone5casescovers.com
     - +.iphone5s5case.com
-    - +.xdaimages.com
+    - +.xdh999.one
     - +.iphonecase5.com
     - +.iphonecases100.com
     - +.iphonecases5.com
-    - +.xdaforums.com
+    - +.xdaimages.com
     - +.iphonecollcase.com
     - +.iphonefc.com
     - +.iphonegermany.com
@@ -13590,15 +13596,15 @@ payload:
     - +.ipod.ch
     - +.ipod.cm
     - +.ipod.co
+    - +.xdaforums.com
     - +.xdaddy.in
     - +.xda-developers.com
-    - +.xda-cdn.com
     - +.ipod.com
+    - +.xda-cdn.com
     - +.xcum.com
     - +.xcity.jp
     - +.xchina.fun
     - +.xchina.co
-    - +.xcg123.com
     - +.ipod.de
     - +.ipod.es
     - +.ipod.eu
@@ -13619,9 +13625,9 @@ payload:
     - +.ipodnano.net
     - +.ipodprices.com
     - +.ipodrip.ca
-    - +.xcancel.com
+    - +.xcg123.com
     - +.ipods.com
-    - +.xcams.com
+    - +.xcancel.com
     - +.ipodtouch.co
     - +.ipodtouch.com
     - +.iporntoo.com
@@ -13635,8 +13641,8 @@ payload:
     - +.iprad-ryoma.com
     - +.ipredator.se
     - +.iproperty.com
+    - +.xcams.com
     - +.xcafe.in
-    - +.xcafe.com
     - +.iptvbin.com
     - +.ipvanish.com
     - +.iqiyiavlive.buzz
@@ -13648,7 +13654,7 @@ payload:
     - +.iranlms.ir
     - +.iransextv.com
     - +.iranx.net
-    - +.xbx.lv
+    - +.xcafe.com
     - +.iridiumbrowser.de
     - +.irna.ir
     - +.ironna.jp
@@ -13660,7 +13666,7 @@ payload:
     - +.isaacmao.com
     - +.isafepal.com
     - +.isbgpsafeyet.com
-    - +.xbtce.com
+    - +.xbx.lv
     - +.isca-speech.org
     - +.ischool.com
     - +.isexlove.tw
@@ -13671,7 +13677,7 @@ payload:
     - +.ishr.ch
     - +.isiknowledge.com
     - +.iskoot.com
-    - +.xbrasilporno.com
+    - +.xbtce.com
     - +.islamhouse.com
     - +.ismaelan.com
     - +.ismprofessional.net
@@ -13683,7 +13689,7 @@ payload:
     - +.issquaredown.com
     - +.issquareup.com
     - +.issuu.com
-    - +.xboyvids.com
+    - +.xbrasilporno.com
     - +.istorytell.com
     - +.istripper.com
     - +.isupportuyghurs.org
@@ -13709,7 +13715,7 @@ payload:
     - +.itigerup.com
     - +.itirex.ru
     - +.itisatrap.org
-    - +.xboxstudios.com
+    - +.xboyvids.com
     - +.itnel.com
     - +.itools.info
     - +.itripto.com
@@ -13724,7 +13730,7 @@ payload:
     - +.itunes-radio.net
     - +.itunes.ca
     - +.itunes.co
-    - +.xboxservices.com
+    - +.xboxstudios.com
     - +.itunes.com
     - +.itunes.hk
     - +.itunes.mx
@@ -13764,7 +13770,7 @@ payload:
     - +.iwantporn.net
     - +.iwaponline.com
     - +.iwara.tv
-    - +.xboxplayanywhere.com
+    - +.xboxservices.com
     - +.iwork.com
     - +.iwork.se
     - +.iwork.wang
@@ -13775,10 +13781,10 @@ payload:
     - +.ixxx.com
     - +.iyalc.com
     - +.iyf.tv
-    - +.xboxone.eu
+    - +.xboxplayanywhere.com
     - +.iyouport.com
     - +.iyouport.org
-    - +.xboxone.com
+    - +.xboxone.eu
     - +.izbank.ir
     - +.izmirautodeskegitimleri.com
     - +.j.mp
@@ -13810,7 +13816,7 @@ payload:
     - +.japanhdv.com
     - +.japanknowledge.com
     - +.japanporn.tv
-    - +.xboxone.co
+    - +.xboxone.com
     - +.japanxxxfilms.com
     - +.japon-girls.com
     - +.japteenx.com
@@ -13823,7 +13829,7 @@ payload:
     - +.jav-subtitles.com
     - +.jav-vr.net
     - +.jav.app
-    - +.xboxlive.com
+    - +.xboxone.co
     - +.jav.dog
     - +.jav.gallery
     - +.jav.guru
@@ -14005,7 +14011,7 @@ payload:
     - +.jerkmate.tv
     - +.jerkmatelive.org
     - +.jerkofftocelebs.com
-    - +.xboxgamestudios.com
+    - +.xboxlive.com
     - +.jessicaturner.com
     - +.jetbrains.ai
     - +.jetbrains.cloud
@@ -14019,7 +14025,7 @@ payload:
     - +.jetfuelapp.com
     - +.jetfuelapps.com
     - +.jex.com
-    - +.xboxgamepass.com
+    - +.xboxgamestudios.com
     - +.jfengtime.com
     - +.jfn.su
     - +.jfrog.com
@@ -14035,7 +14041,7 @@ payload:
     - +.jiaoyou8.com
     - +.jiayoulu.com
     - +.jibemobile.com
-    - +.xboxab.com
+    - +.xboxgamepass.com
     - +.jieav.com
     - +.jifangge.com
     - +.jihadology.net
@@ -14051,9 +14057,9 @@ payload:
     - +.jira-tcsbank.ru
     - +.jira.com
     - +.jitouch.com
-    - +.homedepot.com
+    - +.beatfactoryoutlets.com
     - +.12diasderegalosdeitunes.pe
-    - +.duga.jp
+    - +.mewe.com
     - +.jiuse.icu
     - +.jiuse.io
     - +.jiuse6666.com
@@ -14062,7 +14068,7 @@ payload:
     - +.jiuse823.com
     - +.jivara.global
     - +.jiyou520.com
-    - +.xbox360.org
+    - +.xboxab.com
     - +.jizzboom.com
     - +.jizzbunker.com
     - +.jizzhut.com
@@ -14086,7 +14092,7 @@ payload:
     - +.jm365.work
     - +.jm365.xyz
     - +.jm98.cc
-    - +.xbox360.eu
+    - +.xbox360.org
     - +.jmapibranch1.cc
     - +.jmapibranch2.cc
     - +.jmapibranch3.cc
@@ -14124,7 +14130,7 @@ payload:
     - +.jneurosci.org
     - +.joachims.org
     - +.joanabliss.com
-    - +.xbox360.com
+    - +.xbox360.eu
     - +.jodic-forum.org
     - +.joeswall.com
     - +.johnpersons.com
@@ -14142,7 +14148,7 @@ payload:
     - +.jokerlu1.cc
     - +.jokerlu1.info
     - +.joox.com
-    - +.xbox360.co
+    - +.xbox360.com
     - +.jorropo.net
     - +.jos.com
     - +.journalofdemocracy.org
@@ -14150,10 +14156,10 @@ payload:
     - +.joyclub.de
     - +.joyjoy.net
     - +.joylovedolls.com
-    - +.xbox.org
+    - +.xbox360.co
     - +.joyourself.com
     - +.joysporn.com
-    - +.xbox.eu
+    - +.xbox.org
     - +.jpav.us
     - +.jpavcom.com
     - +.jpbabe.com
@@ -14161,7 +14167,7 @@ payload:
     - +.jpg4.biz
     - +.jpg4.pw
     - +.jpg4us.net
-    - +.xbox.com
+    - +.xbox.eu
     - +.jpmorgan.ru
     - +.jpvhub.com
     - +.jquery.com
@@ -14174,7 +14180,7 @@ payload:
     - +.jsbridgestone.com
     - +.jsdelivr.com
     - +.jsdelivr.net
-    - +.xbox.co
+    - +.xbox.com
     - +.jstor.org
     - +.jstv51.com
     - +.jstv52.com
@@ -14185,7 +14191,7 @@ payload:
     - +.jtvnw.net
     - +.judeporn.com
     - +.juggsjoy.com
-    - +.1000giri.net
+    - +.xbox.co
     - +.juiceced.xyz
     - +.juicytwink.com
     - +.jukujo-club.com
@@ -14199,7 +14205,7 @@ payload:
     - +.junauza.com
     - +.juoaa.com
     - +.jupyter.org
-    - +.xbooru.com
+    - +.1000giri.net
     - +.just.xxx
     - +.justav.net
     - +.justdoit.us
@@ -14231,7 +14237,7 @@ payload:
     - +.juzige.xyz
     - +.juziyue.com
     - +.jvid.com
-    - +.xbooks.work
+    - +.xbooru.com
     - +.jword.jp
     - +.jwpcdn.com
     - +.jwplatform.com
@@ -14245,18 +14251,18 @@ payload:
     - +.k9vidz.com
     - +.ka-wai.com
     - +.kaamuu.com
-    - +.xbookcn.net
+    - +.xbooks.work
     - +.kaggle.com
     - +.kaggle.io
     - +.kaggle.net
     - +.kaggleusercontent.com
+    - +.xbookcn.net
     - +.xbookcn.com
-    - +.xbnat.com
     - +.kagyuoffice.org
-    - +.xbhuijiab.info
+    - +.xbnat.com
     - +.kaipoke.jp
     - +.kairakudoujin.net
-    - +.xbeegtube.com
+    - +.xbhuijiab.info
     - +.kakao.com
     - +.kakao.vc
     - +.kakaobank.com
@@ -14287,7 +14293,7 @@ payload:
     - +.kamisama-maeda-lab.com
     - +.kamkombank.ru
     - +.kampalaexclusiveescorts.com
-    - +.xbanny.com
+    - +.xbeegtube.com
     - +.kanav.info
     - +.kannewyork.com
     - +.kanporno.com
@@ -14315,20 +14321,20 @@ payload:
     - +.kaspersky-labs.com
     - +.kaspersky.be
     - +.kaspersky.ca
+    - +.xbanny.com
     - +.xbabe.mobi
     - +.xbabe.com
     - +.xb18.me
     - +.xaxy.xyz
     - +.xattractive.com
-    - +.xapplist.com
     - +.kaspersky.com
+    - +.xapplist.com
     - +.xanimeporn.tv
     - +.xanimeporn.com
     - +.xandr.com
     - +.xamarin.com
     - +.x99av.com
     - +.x86.fr
-    - +.x6av.com
     - +.kaspersky.cz
     - +.kaspersky.de
     - +.kaspersky.dk
@@ -14354,7 +14360,7 @@ payload:
     - +.kawaiikawaii.jp
     - +.kawase.com
     - +.kaydara.com
-    - +.x3vid.com
+    - +.x6av.com
     - +.kbb.ru
     - +.kbzbank.com
     - +.kbzpay.com
@@ -14403,7 +14409,7 @@ payload:
     - +.khanacademy.org
     - +.khangar.net
     - +.khatrimaza.org
-    - +.x3guide.com
+    - +.x3vid.com
     - +.khotruyentranhx.com
     - +.kichiku-doujinko.com
     - +.kichikuou.com
@@ -14413,7 +14419,7 @@ payload:
     - +.kicu.tv
     - +.kidgrid.tv
     - +.kidsnikeshoes.com
-    - +.x18r.com
+    - +.x3guide.com
     - +.kiji.ca
     - +.kijii.ca
     - +.kijij.ca
@@ -14438,8 +14444,8 @@ payload:
     - +.kindgirls.com
     - +.kindindianporn.com
     - +.123av.org
+    - +.x18r.com
     - +.x18r.co
-    - +.x1337x.ws
     - +.kindle.com
     - +.kindle.de
     - +.kindle.es
@@ -14469,21 +14475,21 @@ payload:
     - +.kingf-av.sbs
     - +.kingf-tv.buzz
     - +.kingfav.sbs
-    - +.x1337x.se
+    - +.x1337x.ws
     - +.kingkongapp.com
     - +.kingofpics.com
     - +.kingstagram.com
-    - +.x1337x.eu
+    - +.x1337x.se
     - +.kinguin.net
     - +.kinguno.xyz
     - +.kink.com
     - +.kinkbook.com
-    - +.x0rd38.xyz
+    - +.x1337x.eu
     - +.kinklive.com
     - +.kinkoid.com
     - +.kinkyfamily.com
     - +.kinkypeepz.com
-    - +.x.team
+    - +.x0rd38.xyz
     - +.kinmen.travel
     - +.kinokuniya.com
     - +.kinopoisk.ru
@@ -14498,22 +14504,22 @@ payload:
     - +.kisscos.net
     - +.kissjav.com
     - +.kissjav.li
-    - +.x.org
+    - +.x.team
     - +.kiwi.jp
     - +.kiwi.kz
     - +.kiwibrowser.com
     - +.kiwix.org
+    - +.x.org
     - +.x.company
-    - +.x.com
     - +.kk.stream
     - +.kkbox.com
-    - +.x.co
+    - +.x.com
     - +.kkddsex7.com
     - +.kkfcc03.com
     - +.kkiah.com
     - +.kknews.cc
     - +.kktix.com
-    - +.x.ai
+    - +.x.co
     - +.kktv.me
     - +.klik.me
     - +.kmdhyy.com
@@ -14521,7 +14527,7 @@ payload:
     - +.kmff17.com
     - +.knightspeak.com
     - +.knovel.com
-    - +.x-wall.org
+    - +.x.ai
     - +.knowyourmeme.com
     - +.knoxemm.com
     - +.koalaporn.com
@@ -14537,9 +14543,9 @@ payload:
     - +.kompozer.net
     - +.konachan.com
     - +.konachan.net
-    - +.x-fetish.org
+    - +.x-wall.org
     - +.konami-igaming.online
-    - +.x-caprice.com
+    - +.x-fetish.org
     - +.konami.com
     - +.konami.net
     - +.konami.org
@@ -14619,7 +14625,7 @@ payload:
     - +.kutjeporno.com
     - +.kuzbank.ru
     - +.kwcg.ca
-    - +.x-berry.com
+    - +.x-caprice.com
     - +.kxsw.life
     - +.kynogon.com
     - +.kyodo-d.info
@@ -14627,16 +14633,16 @@ payload:
     - +.kyodoimages.jp
     - +.kyodonews.jp
     - +.kyodonews.net
-    - +.x-artvideo.net
+    - +.x-berry.com
     - +.kyurem.com
     - +.kzaobao.com
     - +.kzeng.info
-    - +.x-art.com
+    - +.x-artvideo.net
     - +.l-msedge.net
     - +.la-mama.ru
-    - +.wzzyw.buzz
+    - +.x-art.com
     - +.labiennale.org
-    - +.wztv8.com
+    - +.wzzyw.buzz
     - +.lacomics.org
     - +.ladies.com
     - +.ladybaba.net
@@ -14645,11 +14651,11 @@ payload:
     - +.ladyboypornonly.com
     - +.lagranepoca.com
     - +.lala.im
-    - +.wzmyg.com
+    - +.wztv8.com
     - +.lamayeshe.com
-    - +.wzlthw.com
+    - +.wzmyg.com
     - +.lanasbigboobs.com
-    - +.wyqqdz.com
+    - +.wzlthw.com
     - +.landofhope.tv
     - +.langchain.com
     - +.langsuirs.com
@@ -14695,7 +14701,7 @@ payload:
     - +.launchpadlibrarian.org
     - +.lausan.hk
     - +.lavteam.org
-    - +.wyndlabs.ai
+    - +.wyqqdz.com
     - +.laxd.com
     - +.lazymike.com
     - +.lbank.info
@@ -14714,7 +14720,7 @@ payload:
     - +.leafyvpn.net
     - +.leaguehighschool.com
     - +.leagueoflegends.ca
-    - +.wynd.network
+    - +.wyndlabs.ai
     - +.leagueoflegends.com
     - +.leagueoflegends.info
     - +.leagueoflegends.kr
@@ -14787,7 +14793,7 @@ payload:
     - +.lg.com
     - +.lgappstv.com
     - +.lgbtq.games
-    - +.wxw.moe
+    - +.wynd.network
     - +.lge.com
     - +.lgecareers.com
     - +.lghvac.com
@@ -14801,11 +14807,11 @@ payload:
     - +.lianhonghong.com
     - +.lianjiajr.net
     - +.liaowangxizang.net
-    - +.wxw.cat
+    - +.wxw.moe
     - +.liberapay.com
     - +.liberapay.org
     - +.libertysculpturepark.com
-    - +.wxoyt.com
+    - +.wxw.cat
     - +.libgen.fun
     - +.libgen.is
     - +.libgen.life
@@ -14834,7 +14840,7 @@ payload:
     - +.lifestyle-tec.ru
     - +.lifewire.com
     - +.lightbridge.com
-    - +.wwwxoom.com
+    - +.wxoyt.com
     - +.lighter.exchange
     - +.lighter.xyz
     - +.lighti.me
@@ -14880,7 +14886,7 @@ payload:
     - +.linearcollider.org
     - +.linecorp.com
     - +.linefriends.com
-    - +.wwwwebay.com
+    - +.wwwxoom.com
     - +.linegame.jp
     - +.linemobile.com
     - +.linemyshop.com
@@ -14903,12 +14909,12 @@ payload:
     - +.linseysworld.com
     - +.linux.do
     - +.linux.org
-    - +.wwwpornhub.pro
+    - +.wwwwebay.com
     - +.linux.sb
     - +.linuxfoundation.org
     - +.linuxfromscratch.org
     - +.linuxmint.com
-    - +.wwwpaypass.com
+    - +.wwwpornhub.pro
     - +.liquiditytp.com
     - +.liquidvpn.com
     - +.lisiku.com
@@ -14931,7 +14937,7 @@ payload:
     - +.liuxiaotong.com
     - +.live-video.net
     - +.live.com
-    - +.wwwmfacebook.com
+    - +.wwwpaypass.com
     - +.live.eu
     - +.live.net
     - +.liveauction.com
@@ -14961,10 +14967,10 @@ payload:
     - +.livingstream.com
     - +.livingyourambition.com
     - +.livinno.org
-    - +.wwwmacbookair.com
+    - +.wwwmfacebook.com
     - +.lizardporn.com
     - +.lizardwrangler.com
-    - +.wwwlapple.com
+    - +.wwwmacbookair.com
     - +.ll82y2ifdd.top
     - +.llama.com
     - +.llbd10.shop
@@ -15000,7 +15006,7 @@ payload:
     - +.lockobank.ru
     - +.log.rw
     - +.logi.com
-    - +.wwwitunes.com
+    - +.wwwlapple.com
     - +.logicoolg.com
     - +.login-account.net
     - +.login-paypal.com
@@ -15011,10 +15017,10 @@ payload:
     - +.logitech.io
     - +.logitechg.com
     - +.logitechg.fr
+    - +.wwwitunes.com
     - +.wwwipodlounge.com
-    - +.wwwinstagram.com
     - +.loholidayhk.com
-    - +.wwwicloud.com
+    - +.wwwinstagram.com
     - +.lokinet.org
     - +.lol-europe.com
     - +.lolclub.org
@@ -15030,7 +15036,7 @@ payload:
     - +.lolita.bet
     - +.lollipopescorts.com
     - +.lolpcs.com
-    - +.wwwhuluplus.com
+    - +.wwwicloud.com
     - +.lolstatic.com
     - +.lolusercontent.com
     - +.londonhotescort.com
@@ -15061,7 +15067,7 @@ payload:
     - +.lotcrap.com
     - +.louisvuitton.com
     - +.lovart.ai
-    - +.wwwfacebook.com
+    - +.wwwhuluplus.com
     - +.love4porn.com
     - +.love6.tv
     - +.love7.xyz
@@ -15077,7 +15083,7 @@ payload:
     - +.lovejav.net
     - +.loveloveskill.com
     - +.lovemarca.com
-    - +.wwwfacebok.com
+    - +.wwwfacebook.com
     - +.loveparents.org
     - +.lovepartners.life
     - +.loverslab.com
@@ -15099,7 +15105,7 @@ payload:
     - +.lrip.org
     - +.lrysgee.xyz
     - +.lsawards.com
-    - +.wwwebay.net
+    - +.wwwfacebok.com
     - +.lsj2.shop
     - +.lsj40.xyz
     - +.lsjfuli308.xyz
@@ -15108,10 +15114,10 @@ payload:
     - +.lsmkorean.org
     - +.lspimg.com
     - +.lss55.com
-    - +.wwwebay.com
+    - +.wwwebay.net
     - +.lthgav.buzz
+    - +.wwwebay.com
     - +.wwwdecide.com
-    - +.wwwapplemusic.com
     - +.ltube.life
     - +.lu2100.com
     - +.lu2200.com
@@ -15156,15 +15162,15 @@ payload:
     - +.lyfhk.net
     - +.lysol.ca
     - +.lysol.cl
-    - +.wwwapple.net
+    - +.wwwapplemusic.com
     - +.lysol.com
-    - +.wwwapple.com
+    - +.wwwapple.net
     - +.lysol.net
     - +.lzjscript.com
     - +.lzmtnews.org
     - +.m-power.com
     - +.m.me
-    - +.www8-hp.com
+    - +.wwwapple.com
     - +.m12.vc
     - +.m2m.com
     - +.ma1lib.org
@@ -15172,7 +15178,7 @@ payload:
     - +.mabbank.com
     - +.mac-mini.com
     - +.mac.com
-    - +.www.sb
+    - +.www8-hp.com
     - +.mac.eu
     - +.mac.rs
     - +.mac.wang
@@ -15182,11 +15188,11 @@ payload:
     - +.macbook.hk
     - +.macbook.tw
     - +.macbook.wang
+    - +.www.sb
     - +.www-sms-apple.com
-    - +.www-paypal.us
     - +.macbookair.com
+    - +.www-paypal.us
     - +.www-paypal.info
-    - +.www-facebook.com
     - +.macbookair.es
     - +.macbookair.hk
     - +.macbookair.jp
@@ -15194,7 +15200,7 @@ payload:
     - +.macbookair.net
     - +.macbookpro.co
     - +.macbookpro.com
-    - +.www-bestbuystores.com
+    - +.www-facebook.com
     - +.macbookpro.net
     - +.macbookpro.us
     - +.macbookpros.com
@@ -15208,12 +15214,12 @@ payload:
     - +.machine-dna.com
     - +.machogaytube.com
     - +.machos.net
-    - +.wwtbam.com
+    - +.www-bestbuystores.com
     - +.machotube.tv
     - +.macintosh.eu
     - +.macintoshsoftware.com
     - +.macmini.com
-    - +.wwr-stardom.com
+    - +.wwtbam.com
     - +.macosforge.org
     - +.macossierra.com
     - +.macosx.info
@@ -15257,7 +15263,7 @@ payload:
     - +.maedahiroyuki.com
     - +.mafia-linkz.to
     - +.mageconf.com
-    - +.wwitv.com
+    - +.wwr-stardom.com
     - +.magento.com
     - +.magento.net
     - +.magentocommerce.com
@@ -15277,9 +15283,9 @@ payload:
     - +.maileoch.com
     - +.mailhealth.com
     - +.mailicq.org
-    - +.wwe9.com
+    - +.wwitv.com
     - +.mailonline.com
-    - +.wwe.com
+    - +.wwe9.com
     - +.mailonsunday.ie
     - +.mainichi-athletepartners.jp
     - +.mainichi.jp
@@ -15314,7 +15320,7 @@ payload:
     - +.managed-pki.de
     - +.managedmeetingrooms.com
     - +.managedpki.com
-    - +.wwapple.net
+    - +.wwe.com
     - +.management-azure-devices-int.net
     - +.management-azure-devices.net
     - +.mandatewire.com
@@ -15382,7 +15388,7 @@ payload:
     - +.marketing-cloud.com
     - +.marketing-nirvana.com
     - +.marketingcloud.com
-    - +.ww9094.com
+    - +.wwapple.net
     - +.marketo.com
     - +.marketo.net
     - +.marketo.tv
@@ -15432,6 +15438,7 @@ payload:
     - +.mastercard.ca
     - +.mastercard.ch
     - +.mastercard.cl
+    - +.ww9094.com
     - +.wvm0agb4.me
     - +.wuyefuli.org
     - +.wuxiapple.com
@@ -15442,8 +15449,8 @@ payload:
     - +.wujieliulan.com
     - +.wufafangwen.com
     - +.wto.org
-    - +.wtmobile.com
     - +.mastercard.com
+    - +.wtmobile.com
     - +.wtfpeople.com
     - +.wtfpass.com
     - +.wsot2022.com
@@ -15467,7 +15474,6 @@ payload:
     - +.wplace.live
     - +.wpewebkit.org
     - +.wp.com
-    - +.wp-themes.com
     - +.mastercard.cz
     - +.mastercard.de
     - +.mastercard.dk
@@ -15533,7 +15539,7 @@ payload:
     - +.mate-desktop.org
     - +.material.io
     - +.mathoverflow.net
-    - +.woyaolian.org
+    - +.wp-themes.com
     - +.matome-plus.com
     - +.matome-plus.net
     - +.matrix.org
@@ -15593,10 +15599,11 @@ payload:
     - +.mcadforums.com
     - +.mcaf.ee
     - +.mcafee.com
-    - +.wowyoungporn.com
+    - +.woyaolian.org
     - +.mcbank.ru
-    - +.wowstars.com
+    - +.wowyoungporn.com
     - +.mcd.com
+    - +.wowstars.com
     - +.wowsblitz.com
     - +.wowpornlist.xyz
     - +.wowporn.com
@@ -15604,31 +15611,30 @@ payload:
     - +.wowhead.com
     - +.wowgirls.com
     - +.wotblitz.com
-    - +.worldvpn.net
     - +.mcdindia.com
     - +.mcdindonesia.com
     - +.mcdonalds-online.com
     - +.mcdonalds.be
     - +.mcdonalds.ca
+    - +.worldvpn.net
     - +.worldsfastestgamer.net
     - +.worldsex.com
     - +.worldseriesofwarzone.com
     - +.worldsecuresystems.com
-    - +.worldsecureemail.com
     - +.mcdonalds.com
+    - +.worldsecureemail.com
     - +.worldscientific.com
     - +.worldpornvideos.com
     - +.worldofwarships.com
     - +.worldofwarships.asia
     - +.worldofwarplanes.com
-    - +.worldofwarcraft.com
     - +.mcdonalds.hk
     - +.mcdonalds.it
     - +.mcdonalds.no
     - +.mcdonalds.se
     - +.mcdonaldsapps.com
     - +.mcdonaldsarabia.com
-    - +.worldoftanks.eu
+    - +.worldofwarcraft.com
     - +.mceindex.com
     - +.mcisco.com
     - +.mcpeaceofmind.com
@@ -15655,21 +15661,21 @@ payload:
     - +.me-gay.com
     - +.me.com
     - +.me.me
-    - +.worldoftanks.com
+    - +.worldoftanks.eu
     - +.meadjohnson.com
+    - +.worldoftanks.com
     - +.worldofslaves.io
-    - +.worldjournal.com
     - +.meadjohnson.net
     - +.meansys.com
     - +.mearki.com
     - +.meawallet.app
-    - +.worldhack.com
+    - +.worldjournal.com
     - +.mebank.ir
     - +.meccontroller.com
     - +.mecha-mozilla.org
     - +.media-amazon.com
     - +.media-imdb.com
-    - +.worldflipper.jp
+    - +.worldhack.com
     - +.mediachinese.com
     - +.mediaclip.jp
     - +.mediafiles-cisco.com
@@ -15677,14 +15683,14 @@ payload:
     - +.mediamatters.org
     - +.mediasama.com
     - +.mediawiki.org
-    - +.worldescortindex.com
+    - +.worldflipper.jp
     - +.medicalimplants-cadcam.com
     - +.medium.com
     - +.medium.systems
     - +.mediumquality.ru
     - +.medow.ru
     - +.medrxiv.org
-    - +.worldemojiday.com
+    - +.worldescortindex.com
     - +.meendo.com
     - +.meet.new
     - +.meetandfuck.games
@@ -15692,7 +15698,7 @@ payload:
     - +.meetfasttrack.com
     - +.meetsmartbook.com
     - +.meetyourdevices.com
-    - +.worldemojiawards.com
+    - +.worldemojiday.com
     - +.mega.io
     - +.mega.nz
     - +.megaad.nz
@@ -15704,12 +15710,12 @@ payload:
     - +.megafon.ru
     - +.megafonpro.ru
     - +.megalodon.jp
-    - +.worldcuprussia.com
+    - +.worldemojiawards.com
     - +.megapay.nz
     - +.megapbx.ru
     - +.megaphone.fm
     - +.megapornfreehd.com
-    - +.world3d.biz
+    - +.worldcuprussia.com
     - +.megapornpics.com
     - +.megaproxy.com
     - +.megas4.com
@@ -15725,7 +15731,7 @@ payload:
     - +.meizhong.blog
     - +.meizhong.report
     - +.melon.com
-    - +.workstations.tv
+    - +.world3d.biz
     - +.melonstube.com
     - +.meme111.com
     - +.memealerts.com
@@ -15755,7 +15761,7 @@ payload:
     - +.meridian-trust.org
     - +.meridian.net
     - +.meripet.com
-    - +.workspaceone.com
+    - +.workstations.tv
     - +.merkl.xyz
     - +.meshmixer.com
     - +.meshmixerforum.com
@@ -15787,14 +15793,14 @@ payload:
     - +.meteorshowersonline.com
     - +.meteum.ai
     - +.metib.ru
-    - +.workspaceair.com
+    - +.workspaceone.com
     - +.metro.taipei
     - +.metrolife.ca
     - +.metropolitana.tokyo
-    - +.worksmobile.com
+    - +.workspaceair.com
     - +.metrotoons.com
     - +.meuhentai.com
-    - +.mewe.com
+    - +.worksmobile.com
     - +.mexc.co
     - +.mexc.com
     - +.mexcsensors.com
@@ -20024,6 +20030,7 @@ payload:
     - +.qwant.fr
     - +.qwant.it
     - +.qwen.ai
+    - +.qwen.com
     - +.qwenlm.ai
     - +.qysg.cc
     - +.qysg7.buzz
@@ -24796,8 +24803,8 @@ payload:
     - +.voandebele.com
     - +.voanews.com
     - +.voanews.eu
-    - +.juroku.co.jp
-    - +.hyakugo.co.jp
+    - +.jwide.co.kr
+    - +.i.111666.best
     - +.visualarts.gr.jp
     - +.visasignature.co.kr
     - +.visaluxuryhotels.com.ar
@@ -25231,7 +25238,7 @@ payload:
     - +.sci-hub.it.nf
     - +.schwab.com.sg
     - +.schwab.com.hk
-    - +.hsbc.co.nz
+    - +.hsbc.co.th
     - +.sbux.com.my
     - +.sbti.unun.dev
     - +.sbishinseibank.co.jp
@@ -25655,13 +25662,14 @@ payload:
     - +.mi.nakn.jp
     - +.mi.mashiro.site
     - +.mi.kochudaho.me
+    - +.jiuse.com.co
     - +.metroradio.com.hk
     - +.metro.co.uk
     - +.merit-times.com.tw
     - +.melonbooks.co.jp
     - +.megaporno.com.br
-    - +.megamon.co.kr
     - +.worldcurrencycard.co.za
+    - +.megamon.co.kr
     - +.mega.co.nz
     - +.meee.com.tw
     - +.medical-reserve.co.jp
@@ -25719,8 +25727,8 @@ payload:
     - +.mastercard.com.ar
     - +.mastercard.co.za
     - +.mastercard.co.ve
-    - +.mastercard.co.uk
     - +.wufi.org.tw
+    - +.mastercard.co.uk
     - +.mastercard.co.th
     - +.mastercard.co.nz
     - +.mastercard.co.kr
@@ -25740,7 +25748,6 @@ payload:
     - +.macbookair.com.es
     - +.macbookair.com.au
     - +.macbookair.co.uk
-    - +.macbookair.co.kr
     - +.www.ajsands.com
     - +.www.antd.org
     - +.www.aolnews.com
@@ -25758,13 +25765,14 @@ payload:
     - +.www.powerpointninja.com
     - +.www.pxcc.com
     - +.www.s4miniarchive.com
-    - +.mac.com.au
+    - +.macbookair.co.kr
     - +.www.tablesgenerator.com
     - +.www.taiwanonline.cc
     - +.www.wan-press.org
     - +.www.websnapr.com
     - +.www.xicons.org
     - +.adidas.com.my
+    - +.mac.com.au
     - +.m.moegirl.org
     - +.lysol.com.mx
     - +.lysol.co.cr
@@ -25835,8 +25843,8 @@ payload:
     - +.kagyu.org.za
     - +.kagobank.co.jp
     - +.kadokawa.co.jp
-    - +.jwide.co.kr
-    - +.hsbc.co.mu
+    - +.hsbc.co.nz
+    - +.juroku.co.jp
     - +.juhachibank.co.jp
     - +.adidas.com.pe
     - +.jpl.nasa.gov
@@ -25862,8 +25870,8 @@ payload:
     - +.ird.co.jp
     - +.iproperty.com.sg
     - +.iproperty.com.my
-    - +.ipodshop.com.au
-    - +.hsbc.co.kr
+    - +.hsbc.co.mu
+    - +.ipodrocks.com.au
     - +.ipod.com.tw
     - +.ipod.com.sg
     - +.ipod.com.hk
@@ -25916,8 +25924,8 @@ payload:
     - +.intel.com.ec
     - +.intel.com.co
     - +.intel.com.br
-    - +.intel.com.bo
     - +.xhpjc6-cdn-settings.appsflyersdk.com
+    - +.intel.com.bo
     - +.intel.com.au
     - +.intel.com.ar
     - +.intel.co.za
@@ -25948,8 +25956,8 @@ payload:
     - +.ikea.com.sg
     - +.ikea.com.sa
     - +.ikea.com.ru
-    - +.ikea.com.ro
     - +.xinmiao.com.hk
+    - +.ikea.com.ro
     - +.ikea.com.pt
     - +.ikea.com.pr
     - +.ikea.com.pl
@@ -25993,12 +26001,12 @@ payload:
     - +.ibkr.com.sg
     - +.ibkr.com.hk
     - +.ibkr.com.au
-    - +.ibkr.co.uk
-    - +.hsbc.co.th
+    - +.hsbc.co.uk
+    - +.ibkr.co.in
     - +.i69.com.tw
     - +.i.lithium.com
-    - +.i.111666.best
     - +.schwab.co.uk
+    - +.hyakugo.co.jp
     - +.hwayue.org.tw
     - +.huffingtonpost.com.mx
     - +.huffingtonpost.com.au
@@ -26025,11 +26033,11 @@ payload:
     - +.hsbc.com.bd
     - +.hsbc.com.au
     - +.hsbc.com.ar
-    - +.hsbc.co.uk
-    - +.ibkr.co.in
+    - +.ibkr.co.uk
     - +.visualstudio.co.uk
     - +.pinterest.co.in
-    - +.ipodrocks.com.au
+    - +.ipodshop.com.au
+    - +.hsbc.co.kr
     - +.hsbc.co.jp
     - +.hsbc.co.in
     - +.hsbc.co.id
@@ -26199,14 +26207,14 @@ payload:
     - +.gettyimages.co.nz
     - +.gettyimages.co.jp
     - +.get.dappcdn.com
-    - +.adidas.com.tw
     - +.xuan.com.my
+    - +.adidas.com.tw
     - +.gelbooru.wjcodes.com
     - +.geforce.com.tw
     - +.geforce.co.uk
     - +.geforce.co.kr
-    - +.geelongadvertiser.com.au
     - +.xuxaverso.com.br
+    - +.geelongadvertiser.com.au
     - +.gcc.org.hk
     - +.gbank.com.mm
     - +.gazetarussa.com.br
@@ -26215,8 +26223,8 @@ payload:
     - +.garena.co.id
     - +.gamez.com.tw
     - +.gamer.ne.jp
-    - +.gamer.com.tw
     - +.xvideo.vlog.br
+    - +.gamer.com.tw
     - +.gameover.com.hk
     - +.gamefocus.co.kr
     - +.gamebase.com.tw
@@ -26231,23 +26239,23 @@ payload:
     - +.freeviewplus.net.au
     - +.free.com.tw
     - +.foxtel.com.au
-    - +.foxsports.net.br
     - +.xvideos.tv.br
+    - +.foxsports.net.br
     - +.foxsports.com.ve
-    - +.foxsports.com.uy
     - +.xvideos5.com.br
+    - +.foxsports.com.uy
     - +.foxsports.com.py
     - +.foxsports.com.pe
     - +.foxsports.com.mx
     - +.foxsports.com.gt
     - +.foxsports.com.ec
     - +.foxsports.com.co
-    - +.foxsports.com.br
     - +.xvideosnovinha.com.br
+    - +.foxsports.com.br
     - +.foxsports.com.bo
-    - +.foxsports.com.ar
     - +.xvideosup.com.br
     - +.xvideosx.com.br
+    - +.foxsports.com.ar
     - +.foxsports.co.ve
     - +.forum.cyberctm.com
     - +.flatmates.com.au
@@ -26351,8 +26359,8 @@ payload:
     - +.ebay.com.hk
     - +.ebay.com.ec
     - +.ebay.com.au
-    - +.ebay.com.ar
     - +.xxxpornozinho.blog.br
+    - +.ebay.com.ar
     - +.ebay.co.za
     - +.ebay.co.ve
     - +.ebay.co.uk
@@ -26373,8 +26381,8 @@ payload:
     - +.durex.com.ph
     - +.durex.com.pe
     - +.durex.com.ng
-    - +.durex.com.my
     - +.xxxvideo.blog.br
+    - +.durex.com.my
     - +.durex.com.hr
     - +.durex.com.co
     - +.durex.com.bd
@@ -26385,7 +26393,6 @@ payload:
     - +.durex.co.nz
     - +.durex.co.il
     - +.durex.co.id
-    - +.jiuse.com.co
     - +.duckduckgo.com.tw
     - +.xxxx.com.au
     - +.duckduckgo.com.mx
