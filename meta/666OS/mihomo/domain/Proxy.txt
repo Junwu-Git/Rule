@@ -1,7 +1,7 @@
 # NAME: Proxy
 # AUTHOR: YYDS666
-# UPDATED: 2026-12-12 16:58:50
-# TOTAL: 27571
+# UPDATED: 2026-12-14 15:17:03
+# TOTAL: 27575
 +.000webhost.com
 +.01.org
 +.02weqj32.com
@@ -4764,6 +4764,9 @@
 +.bybit.biz
 +.bybit.cloud
 +.bybit.com
++.bybit.eu
++.bybit.kz
++.bybit.org
 +.bybitglobal.com
 +.bycbe.com
 +.bycsi.com
@@ -8775,6 +8778,7 @@
 +.ffacebook.com
 +.ffbbbdc6d3c353211fe2ba39c9f744cd.com
 +.ffddff.com
++.ffe390afd658c19dcbf707e0597b846d.de
 +.fffdm.com
 +.fffucked.com
 +.fflick.com
@@ -17025,7 +17029,6 @@
 +.ntp.t.ring.gr.jp
 +.ntp.tohoku.ac.jp
 +.ntp.tut.ac.jp
-+.ntp.ufe.cz
 +.ntp0.ring.gr.jp
 +.ntp1.jst.mfeed.ad.jp
 +.ntp1.plala.or.jp
@@ -19245,6 +19248,8 @@
 +.qwant.de
 +.qwant.fr
 +.qwant.it
++.qwen.ai
++.qwenlm.ai
 +.qysg.cc
 +.qysg7.buzz
 +.qysg8.buzz
@@ -22467,7 +22472,6 @@
 +.time-messenger.ru
 +.time.com
 +.time.gov
-+.time.nrc.ca
 +.timefxapp.com
 +.timelinestoryteller.com
 +.timerbank.ru
@@ -24941,6 +24945,7 @@
 +.wsjplus.com
 +.wsjshop.com
 +.wsjwine.com
++.wsot2022.com
 +.wtfpass.com
 +.wtfpeople.com
 +.wtmobile.com
@@ -27005,12 +27010,9 @@ ntdofifreemobile-tgc.cdn.hinet.net
 ntdofifreepc-tgc.cdn.hinet.net
 ntdofifreetv-tgc.cdn.hinet.net
 ntdofifreevcpc-tgc.cdn.hinet.net
-ntp-b.nist.gov
-ntp-c.colorado.edu
-ntp-d.nist.gov
-ntp-wwv.nist.gov
 ntp.time.nl
 ntp.ubuntu.com
+ntp.ufe.cz
 ntp0.ntp-servers.net
 ntp1.ntp-servers.net
 ntp1.time.nl
@@ -27250,6 +27252,7 @@ static.siege-amazon.com
 statics-marketingsites-eas-ms-com.akamaized.net
 statics-marketingsites-eus-ms-com.akamaized.net
 statics-marketingsites-wcus-ms-com.akamaized.net
+stdtime.gov.hk
 steambroadcast.akamaized.net
 steamcdn-a.akamaihd.net
 steamcloudsweden.blob.core.windows.net
@@ -27308,11 +27311,16 @@ time-e-wwv.nist.gov
 time.apple.com
 time.asia.apple.com
 time.aws.com
+time.chu.nrc.ca
 time.cloudflare.com
 time.euro.apple.com
 time.facebook.com
 time.google.com
+time.hko.hk
 time.nist.gov
+time.nrc.ca
+time.smg.gov.mo
+time.ufe.cz
 time.windows.com
 time1.facebook.com
 time1.google.com
@@ -27386,11 +27394,7 @@ unblockdmm.com
 uncyclopedia.hk
 uncyclopedia.tw
 upornia.com
-ut1-time.colorado.edu
 ut1-wwv.nist.gov
-utcnist.colorado.edu
-utcnist2.colorado.edu
-utcnist3.colorado.edu
 uts-api.itunes.apple.com
 uygur.fc2web.com
 uymaarip.com

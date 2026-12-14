@@ -1,7 +1,7 @@
 # NAME: Crypto
 # AUTHOR: YYDS666
-# UPDATED: 2026-12-12 17:00:28
-# TOTAL: 496
+# UPDATED: 2026-12-14 15:16:56
+# TOTAL: 500
 +.1inch.io
 +.aave.com
 +.account-paypal.info
@@ -110,6 +110,9 @@
 +.bybit.biz
 +.bybit.cloud
 +.bybit.com
++.bybit.eu
++.bybit.kz
++.bybit.org
 +.bybitglobal.com
 +.bycbe.com
 +.bycsi.com
@@ -158,6 +161,7 @@
 +.fantom.foundation
 +.fantom.network
 +.ffbbbdc6d3c353211fe2ba39c9f744cd.com
++.ffe390afd658c19dcbf707e0597b846d.de
 +.fiat24.com
 +.filipino-music.net
 +.flare.network

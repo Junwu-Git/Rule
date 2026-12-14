@@ -1,7 +1,7 @@
 # NAME: AI
 # AUTHOR: YYDS666
-# UPDATED: 2026-12-12 17:00:25
-# TOTAL: 323
+# UPDATED: 2026-12-14 15:16:53
+# TOTAL: 325
 +.agentclientprotocol.com
 +.ai.com
 +.ai.meta.com
@@ -207,6 +207,8 @@
 +.pplx.ai
 +.proactivebackend-pa.googleapis.com
 +.qoder.com
++.qwen.ai
++.qwenlm.ai
 +.replicate.com
 +.replika.com
 +.robinfrontend-pa.googleapis.com

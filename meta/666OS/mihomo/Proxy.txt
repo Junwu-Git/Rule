@@ -1,6 +1,6 @@
 # NAME: Proxy
 # AUTHOR: YYDS666
-# UPDATED: 2026-12-12 16:58:50
+# UPDATED: 2026-12-14 15:17:03
 # TOTAL: 22934
 DOMAIN-SUFFIX,000webhost.com
 DOMAIN-SUFFIX,01.org
@@ -3853,9 +3853,6 @@ DOMAIN-SUFFIX,byapps.net
 DOMAIN-SUFFIX,bybdc6.com
 DOMAIN-SUFFIX,bybeatsdre.com
 DOMAIN-SUFFIX,bybit-global.com
-DOMAIN-SUFFIX,bybit.biz
-DOMAIN-SUFFIX,bybit.cloud
-DOMAIN-SUFFIX,bybit.com
 DOMAIN-SUFFIX,bybitglobal.com
 DOMAIN-SUFFIX,bycbe.com
 DOMAIN-SUFFIX,bycsi.com
@@ -7492,6 +7489,7 @@ DOMAIN-SUFFIX,fetlife.com
 DOMAIN-SUFFIX,ffacebook.com
 DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
 DOMAIN-SUFFIX,ffddff.com
+DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de
 DOMAIN-SUFFIX,fffdm.com
 DOMAIN-SUFFIX,fffucked.com
 DOMAIN-SUFFIX,fflick.com
@@ -14528,7 +14526,6 @@ DOMAIN-SUFFIX,ntp.se
 DOMAIN-SUFFIX,ntp.t.ring.gr.jp
 DOMAIN-SUFFIX,ntp.tohoku.ac.jp
 DOMAIN-SUFFIX,ntp.tut.ac.jp
-DOMAIN-SUFFIX,ntp.ufe.cz
 DOMAIN-SUFFIX,ntp0.ring.gr.jp
 DOMAIN-SUFFIX,ntp3.jst.mfeed.ad.jp
 DOMAIN-SUFFIX,ntp3.v6.mfeed.ad.jp
@@ -16496,6 +16493,8 @@ DOMAIN-SUFFIX,quotable.com
 DOMAIN-SUFFIX,quote.longbridge.global
 DOMAIN-SUFFIX,quovadisglobal.com
 DOMAIN-SUFFIX,qutebrowser.org
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,qysg.cc
 DOMAIN-SUFFIX,qysg7.buzz
 DOMAIN-SUFFIX,qysg8.buzz
@@ -19381,7 +19380,6 @@ DOMAIN-SUFFIX,tiltbrush.com
 DOMAIN-SUFFIX,time-messenger.ru
 DOMAIN-SUFFIX,time.com
 DOMAIN-SUFFIX,time.gov
-DOMAIN-SUFFIX,time.nrc.ca
 DOMAIN-SUFFIX,timefxapp.com
 DOMAIN-SUFFIX,timelinestoryteller.com
 DOMAIN-SUFFIX,timerbank.ru
@@ -21420,6 +21418,7 @@ DOMAIN-SUFFIX,wsjmediakit.com
 DOMAIN-SUFFIX,wsjplus.com
 DOMAIN-SUFFIX,wsjshop.com
 DOMAIN-SUFFIX,wsjwine.com
+DOMAIN-SUFFIX,wsot2022.com
 DOMAIN-SUFFIX,wtfpass.com
 DOMAIN-SUFFIX,wtfpeople.com
 DOMAIN-SUFFIX,wtmobile.com
@@ -22624,6 +22623,7 @@ DOMAIN-KEYWORD,bsky
 DOMAIN-KEYWORD,bumptop
 DOMAIN-KEYWORD,businessinsider
 DOMAIN-KEYWORD,buyitnow
+DOMAIN-KEYWORD,bybit
 DOMAIN-KEYWORD,calgon
 DOMAIN-KEYWORD,canon
 DOMAIN-KEYWORD,canva

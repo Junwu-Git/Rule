@@ -1,7 +1,7 @@
 # NAME: Crypto
 # AUTHOR: YYDS666
-# UPDATED: 2026-12-12 17:00:28
-# TOTAL: 418
+# UPDATED: 2026-12-14 15:16:56
+# TOTAL: 417
 DOMAIN-SUFFIX,1inch.io
 DOMAIN-SUFFIX,aave.com
 DOMAIN-SUFFIX,account-paypal.info
@@ -77,9 +77,6 @@ DOMAIN-SUFFIX,byapis.com
 DOMAIN-SUFFIX,byapps.net
 DOMAIN-SUFFIX,bybdc6.com
 DOMAIN-SUFFIX,bybit-global.com
-DOMAIN-SUFFIX,bybit.biz
-DOMAIN-SUFFIX,bybit.cloud
-DOMAIN-SUFFIX,bybit.com
 DOMAIN-SUFFIX,bybitglobal.com
 DOMAIN-SUFFIX,bycbe.com
 DOMAIN-SUFFIX,bycsi.com
@@ -128,6 +125,7 @@ DOMAIN-SUFFIX,experiencebillmelater.com
 DOMAIN-SUFFIX,fantom.foundation
 DOMAIN-SUFFIX,fantom.network
 DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
+DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de
 DOMAIN-SUFFIX,fiat24.com
 DOMAIN-SUFFIX,filipino-music.net
 DOMAIN-SUFFIX,flare.network
@@ -409,6 +407,7 @@ DOMAIN-SUFFIX,zklighter.elliot.ai
 DOMAIN-KEYWORD,binance
 DOMAIN-KEYWORD,binancezh
 DOMAIN-KEYWORD,braintreepayments
+DOMAIN-KEYWORD,bybit
 DOMAIN-KEYWORD,huobi
 DOMAIN-KEYWORD,okx-dns
 DOMAIN-KEYWORD,paypal
