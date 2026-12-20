@@ -1,7 +1,7 @@
 # NAME: SocialMedia
 # AUTHOR: YYDS666
-# UPDATED: 2026-12-18 05:35:31
-# TOTAL: 635
+# UPDATED: 2026-12-20 04:41:30
+# TOTAL: 633
 +.9ineverse.com
 +.aboutfacebook.com
 +.accessfacebookfromschool.com
@@ -633,7 +633,5 @@ e122475.dscg.akamaiedge.net
 fbcdn-a.akamaihd.net
 licdn.cn.cdn20.com
 linkedin.sc.omtrdc.net
-st-ok-pts.cdn-vk.ru
-st-ok.cdn-vk.ru
 stats.vk-portal.net
 target.vk.com

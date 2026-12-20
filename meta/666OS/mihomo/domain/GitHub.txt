@@ -1,7 +1,7 @@
 # NAME: GitHub
 # AUTHOR: YYDS666
-# UPDATED: 2026-12-18 05:37:03
-# TOTAL: 66
+# UPDATED: 2026-12-20 04:41:30
+# TOTAL: 64
 +.atom.io
 +.cafe.github.com
 +.collector.github.com
@@ -35,10 +35,8 @@
 +.opensource.guide
 +.repo.new
 +.thegithubshop.com
-copilot-proxy.githubusercontent.com
 copilot-telemetry-service.githubusercontent.com
 copilot-telemetry.githubusercontent.com
-copilot-workspace.githubnext.com
 copilotprodattachments.blob.core.windows.net
 github-api.arkoselabs.com
 github-cloud.s3.amazonaws.com

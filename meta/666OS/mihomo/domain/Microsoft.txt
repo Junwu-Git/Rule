@@ -1,7 +1,7 @@
 # NAME: Microsoft
 # AUTHOR: YYDS666
-# UPDATED: 2026-12-18 05:35:31
-# TOTAL: 763
+# UPDATED: 2026-12-20 04:41:29
+# TOTAL: 737
 +.1drv.com
 +.1drv.ms
 +.21vbc.com
@@ -645,38 +645,27 @@
 +.xbx.lv
 +.yammer.com
 aurora-customization-usw2.lithium.com
-az764295.vo.msecnd.net
-azure.microsoft.com
-azuremarketplace.microsoft.com
 azuremigrate.download.prss.microsoft.com
 azuremigratetest.download.prss.microsoft.com
 azurestackhub.download.prss.microsoft.com
 azurestackhubuat.download.prss.microsoft.com
 b.c2r.ts.cdn.office.net
-bingsettingssearch.trafficmanager.net
 bj1.api.bing.com
-builds.dotnet.microsoft.com
 cbdstest.download.prss.microsoft.com
 cn.windowssearch.com
 collaborate.download.prss.microsoft.com
 collaborateppe.download.prss.microsoft.com
-copilot-proxy.githubusercontent.com
 copilot-telemetry-service.githubusercontent.com
 copilot-telemetry.githubusercontent.com
-copilot-workspace.githubnext.com
 copilotprodattachments.blob.core.windows.net
-crl.microsoft.com
 ctldl.windowsupdate.com
 dc.applicationinsights.azure.com
 dc.services.visualstudio.com
-default.exp-tas.com
 developer.microsoft.com
-dotnetcli.trafficmanager.net
 download.microsoft.com
 download.visualstudio.microsoft.com
 dreamspark.download.prss.microsoft.com
 dreamsparkuat.download.prss.microsoft.com
-dtlgalleryint.cloudapp.net
 f.c2r.ts.cdn.office.net
 github-api.arkoselabs.com
 github-cloud.s3.amazonaws.com
@@ -692,29 +681,22 @@ itacademyuat.download.prss.microsoft.com
 lex.download.prss.microsoft.com
 lexuat.download.prss.microsoft.com
 live.applicationinsights.azure.com
-location.microsoft.com
 mbs.download.prss.microsoft.com
 mpnbenefits.download.prss.microsoft.com
 mpnbenefitsrtl.download.prss.microsoft.com
 mpnbenefitsrtluat.download.prss.microsoft.com
-mscrl.microsoft.com
 msdn.download.prss.microsoft.com
 msdprod-ad.download.prss.microsoft.com
 msproduct.download.prss.microsoft.com
 mwf-service.akamaized.net
 myvs.download.prss.microsoft.com
-ocsp.microsoft.com
 oemsoc.download.prss.microsoft.com
 oemsocuat.download.prss.microsoft.com
 officecdn-microsoft-com.akamaized.net
 officecdn.microsoft.com
 officemkt.download.prss.microsoft.com
 officemktuat.download.prss.microsoft.com
-oneocsp.microsoft.com
 osrelease.download.prss.microsoft.com
-packages.microsoft.com
-poshtestgallery.cloudapp.net
-prodforza.blob.core.windows.net
 production-copilot-host-westus.webpubsub.azure.com
 productionresultssa0.blob.core.windows.net
 productionresultssa1.blob.core.windows.net
@@ -736,8 +718,6 @@ productionresultssa6.blob.core.windows.net
 productionresultssa7.blob.core.windows.net
 productionresultssa8.blob.core.windows.net
 productionresultssa9.blob.core.windows.net
-psg-int-centralus.cloudapp.net
-psg-int-eastus.cloudapp.net
 rink.hockeyapp.net
 rsm.download.prss.microsoft.com
 rt.services.visualstudio.com
@@ -751,17 +731,11 @@ statics.teams.cdn.office.net
 storecorefulfillment.download.prss.microsoft.com
 storeedge.microsoft.com
 storeedgefd.dsx.mp.microsoft.com
-sundry-star-net-geo.trafficmanager.net
 surface.download.prss.microsoft.com
 surface.downloads.prss.microsoft.com
 vlportal.download.prss.microsoft.com
 volic.download.prss.microsoft.com
-vscode-sync-insiders.trafficmanager.net
-vscode-sync.trafficmanager.net
-vscode.blob.core.windows.net
 vscode.download.prss.microsoft.com
-vscode.search.windows.net
 vsmarketplacebadge.apphb.com
 vz.download.prss.microsoft.com
 windbg.download.prss.microsoft.com
-www.microsoft.com

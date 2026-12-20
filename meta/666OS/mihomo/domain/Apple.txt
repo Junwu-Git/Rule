@@ -1,7 +1,7 @@
 # NAME: Apple
 # AUTHOR: YYDS666
-# UPDATED: 2026-12-18 05:35:28
-# TOTAL: 1696
+# UPDATED: 2026-12-20 04:39:55
+# TOTAL: 1693
 +.100beatscheap.com
 +.12diasdepresentesdeitunes.com
 +.12diasderegalosdeitunes.cl
@@ -1442,6 +1442,7 @@ adcdownload.apple.com.akadns.net
 amp-api-edge-lb-cn.itunes-apple.com.akadns.net
 amp-api-edge-lb.itunes-apple.com.akadns.net
 amp-api-edge.apps.apple.com
+amp-api-edge.media.apple.com
 amp-api-edge.music.apple.com
 amp-api-search-edge.apps.apple.com
 amp-api-updates.apps.apple.com
@@ -1458,7 +1459,6 @@ appldnld.g.aaplimg.com
 apple-relay.apple.com
 apple-relay.cloudflare.com
 apple-relay.fastly-edge.com
-apple-tv-plus-press.apple.com
 appleid.cdn-apple.com
 appleworldwidedeveloper.hb-api.omtrdc.net
 appleworldwidedeveloper.sc.omtrdc.net
@@ -1551,8 +1551,6 @@ gspe85-cn-ssl.ls.apple.com
 guzzoni-apple-com.v.aaplimg.com
 guzzoni.apple.com
 guzzoni.smoot.apple.com
-hls-amt.itunes.apple.com
-hls.itunes.apple.com
 images.apple.com.edgekey.net.globalredir.akadns.net
 inappcheck-cn.itunes-apple.com.akadns.net
 inappcheck-lb.itunes-apple.com.akadns.net
@@ -1636,6 +1634,7 @@ s2.mzstatic.com
 s3.mzstatic.com
 s4.mzstatic.com
 s5.mzstatic.com
+sandbox.itunes.apple.com
 se-edge.itunes.apple.com
 se2.itunes.apple.com
 search.itunes.apple.com
@@ -1680,13 +1679,11 @@ tj-pod1-smp-device.apple.com
 tj-pod2-smp-device.apple.com
 tj-pod3-smp-device.apple.com
 tv.apple.com
-tv.applemusic.com
 universal-activity-service.itunes.apple.com
 updates-http.cdn-apple.com
 updates-http.cdn-apple.com.akadns.net
 updates.cdn-apple.com
 upp.itunes.apple.com
-uts-api.itunes.apple.com
 valid.apple.com
 valid.origin-apple.com.akadns.net
 weather-data.apple.com

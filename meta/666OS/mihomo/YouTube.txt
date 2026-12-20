@@ -1,7 +1,7 @@
 # NAME: YouTube
 # AUTHOR: YYDS666
-# UPDATED: 2026-12-18 05:37:03
-# TOTAL: 21
+# UPDATED: 2026-12-20 04:41:30
+# TOTAL: 22
 DOMAIN,yt3.googleusercontent.com
 DOMAIN-SUFFIX,ads.youtube.com
 DOMAIN-SUFFIX,ggpht.cn
@@ -10,6 +10,7 @@ DOMAIN-SUFFIX,googlevideo.com
 DOMAIN-SUFFIX,wide-youtube.l.google.com
 DOMAIN-SUFFIX,withyoutube.com
 DOMAIN-SUFFIX,youtu.be
+DOMAIN-SUFFIX,youtube-3rd-party.com
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtube-ui.l.google.com
 DOMAIN-SUFFIX,youtubeeducation.com

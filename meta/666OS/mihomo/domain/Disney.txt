@@ -1,7 +1,7 @@
 # NAME: Disney
 # AUTHOR: YYDS666
-# UPDATED: 2026-12-18 05:37:03
-# TOTAL: 224
+# UPDATED: 2026-12-20 04:41:30
+# TOTAL: 222
 +.112263.com
 +.20thcenturystudios.com
 +.20thcenturystudios.com.au
@@ -222,7 +222,5 @@
 +.wwwhuluplus.com
 disney.my.sentry.io
 disneyplus.com.ssl.sc.omtrdc.net
-espn.api.edge.bamgrid.com
 espn.hb.omtrdc.net
 espndotcom.tt.omtrdc.net
-hulu.playback.edge.bamgrid.com
