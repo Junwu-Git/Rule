@@ -1,6 +1,6 @@
 # NAME: AppleCN
 # AUTHOR: YYDS666
-# UPDATED: 2026-12-22 07:54:32
+# UPDATED: 2026-12-24 06:23:56
 # TOTAL: 39
 +.apple-cloudkit.com
 +.apple-dns.cn
