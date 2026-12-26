@@ -1,6 +1,6 @@
 # NAME: LocationDKS
 # AUTHOR: YYDS666
-# UPDATED: 2026-12-24 06:24:07
+# UPDATED: 2026-12-26 06:17:02
 # TOTAL: 5
 +.amemv.com
 +.apissl.ksapisrv.com
