@@ -1,7 +1,7 @@
 # NAME: Facebook
 # AUTHOR: YYDS666
-# UPDATED: 2026-12-26 06:17:02
-# TOTAL: 471
+# UPDATED: 2026-12-26 14:53:11
+# TOTAL: 472
 +.aboutfacebook.com
 +.accessfacebookfromschool.com
 +.acebooik.com
@@ -434,6 +434,7 @@
 +.lnstagram-help.com
 +.login-account.net
 +.markzuckerberg.com
++.meta.com
 +.midentsolutions.com
 +.mobilefacebook.com
 +.moneywithfacebook.com

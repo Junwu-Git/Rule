@@ -1,9 +1,8 @@
 # NAME: Direct
 # AUTHOR: YYDS666
-# UPDATED: 2026-12-26 06:17:02
-# TOTAL: 33
+# UPDATED: 2026-12-26 14:53:11
+# TOTAL: 29
 +.checkip.dyndns.org
-+.checkip.synology.com
 +.checkipv6.dyndns.org
 +.cloudstudio.work
 +.cocopilot.org
@@ -17,10 +16,7 @@
 +.ngrok-free.app
 +.ntp.org
 +.quickconnect.to
-+.speedtest.cn
 +.steamcontent.com
-+.synology.com
-captive.apple.com
 connect.qq.com
 connect.rom.miui.com
 connectivitycheck.gstatic.com
