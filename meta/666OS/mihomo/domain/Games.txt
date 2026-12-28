@@ -1,7 +1,7 @@
 # NAME: Games
 # AUTHOR: YYDS666
-# UPDATED: 2026-12-26 14:53:12
-# TOTAL: 1194
+# UPDATED: 2026-12-28 05:40:13
+# TOTAL: 1216
 +.100classicbooks.com
 +.123u.com
 +.17173.com
@@ -80,6 +80,7 @@
 +.apexlegends.com
 +.appeeres.com
 +.arcaea.cn
++.arcane.com
 +.arcraiders.com
 +.arknights.com
 +.arknights.com.cn
@@ -91,6 +92,7 @@
 +.astral-vector.com
 +.awayoutgame.com
 +.ayudanintendo.com
++.bandletale.com
 +.battle.net
 +.battlebreakers.com
 +.battlecare.net
@@ -173,6 +175,7 @@
 +.cncrivals.com
 +.codm.com
 +.commandandconquer.com
++.competetft.com
 +.conquerwithcharacter.com
 +.convrgencegame.com
 +.cowlevel.net
@@ -263,6 +266,7 @@
 +.electronicarts.fr
 +.embark-studios.com
 +.embark.games
++.emea-competitiveops.com
 +.enlisted.net
 +.epicgames.com
 +.epicgames.dev
@@ -364,6 +368,7 @@
 +.heroesofthestorm.com
 +.heroesports.com
 +.herogame.com
++.hextechmayhem.com
 +.hgto.cc
 +.highmoonstudios.com
 +.historyofdota.com
@@ -653,6 +658,8 @@
 +.playnintendo.com
 +.playoverwatch.com
 +.playparagon.com
++.playriftbound.com
++.playruneterra.com
 +.playstation
 +.playstation.com
 +.playstation.net
@@ -718,26 +725,34 @@
 +.rbxinfra.net
 +.rbxlabs.com
 +.rbxtrk.com
++.rdatasrv.net
 +.reachthefinals.com
 +.realcybertron.com
 +.realityscan.com
 +.renovacionxboxlive.com
 +.resella.jp
 +.resellablue.com
++.rgmerch.io
 +.rgpub.io
 +.riot-games.com
++.riot-store.co.kr
 +.riot.com
 +.riot.net
++.riotcdn.com
 +.riotcdn.net
++.riotesports.com
++.riotesportsdata.com
 +.riotforgegames.com
 +.riotgames.co.kr
 +.riotgames.com
 +.riotgames.info
++.riotgames.io
 +.riotgames.jp
 +.riotgames.net
 +.riotgames.tv
 +.riotpin.com
 +.riotpoints.com
++.riotsports.com
 +.rmwxgame.com
 +.ro-blox.com
 +.ro.com
@@ -823,6 +838,7 @@
 +.snkesports.com
 +.snkplaymore.info
 +.solidstate.com
++.songofnunu.com
 +.sonyentertainmentnetwork.com
 +.spearhead.kr
 +.speedhunters.com
@@ -911,8 +927,10 @@
 +.taptapdada.com
 +.tarkov.com
 +.tcfmglobal.com
++.teamfighttactics.com
 +.teamneedforspeed.com
 +.tellmewhygame.com
++.tellstones.com
 +.tencent-gcloud.com
 +.tencentstart.com
 +.testplus.cn
@@ -924,6 +942,7 @@
 +.tgprocs.net
 +.thedreadwolfrises.com
 +.thelegendarystarfy.com
++.themageseeker.com
 +.themisweeps.com
 +.thesims.com
 +.thesims3.com
@@ -963,6 +982,7 @@
 +.uo.com
 +.uoherald.com
 +.uplay.com
++.valorantesports.com
 +.valve.net
 +.valvesoftware.com
 +.videoxiaoyouxi.com
@@ -1005,6 +1025,7 @@
 +.wiisportsresort.com
 +.wiiugamepad.com
 +.wiivc.net
++.wildriftesports.com
 +.winegame.net
 +.wmsj.cn
 +.wmsjsteam.com
@@ -1145,6 +1166,7 @@ osu.ppy.sh
 prd-priconne-redive.akamaized.net
 prodforza.blob.core.windows.net
 pubg1.battleye.com
+riotgamespatcher-a.akamaihd.net
 roblox-load-generator-configuration.s3.us-east-2.amazonaws.com
 roblox-poc.global.ssl.fastly.net
 robloxcorp.s.llnwi.net

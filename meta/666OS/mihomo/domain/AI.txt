@@ -1,16 +1,15 @@
 # NAME: AI
 # AUTHOR: YYDS666
-# UPDATED: 2026-12-26 14:53:13
-# TOTAL: 337
+# UPDATED: 2026-12-28 05:40:21
+# TOTAL: 351
 +.agentclientprotocol.com
 +.ai.com
++.ai.dev
++.ai.google.dev
 +.ai.meta.com
 +.ai.studio
-+.aicode.googleapis.com
-+.aida.googleapis.com
 +.aidemos.meta.com
 +.aiproxy.io
-+.aisandbox-pa.googleapis.com
 +.aistudio.google.com
 +.algolia.net
 +.ant.dev
@@ -31,6 +30,7 @@
 +.artificialanalysis.ai
 +.auth0.com
 +.bard.google.com
++.bolt.new
 +.cerebras.ai
 +.character.ai
 +.chat.com
@@ -145,9 +145,9 @@
 +.jules.google.com
 +.kimi.ai
 +.kiro.dev
++.kling.ai
 +.labs.google
 +.labs.google.com
-+.labstailwind.pa.googleapis.com
 +.langchain.com
 +.launchdarkly.com
 +.leonardo.ai
@@ -155,6 +155,9 @@
 +.liveperson.net
 +.llama.com
 +.lmstudio.ai
++.lovable.app
++.lovable.dev
++.lovableproject.com
 +.lovart.ai
 +.lpsnmedia.net
 +.magnific.com
@@ -215,7 +218,6 @@
 +.qwenlm.ai
 +.replicate.com
 +.replika.com
-+.robinfrontend-pa.googleapis.com
 +.runwayml.com
 +.searchgpt.com
 +.segment.io
@@ -229,6 +231,8 @@
 +.stablediffusionweb.com
 +.stitch.withgoogle.com
 +.stripe.com
++.suno.ai
++.suno.com
 +.synthesia.io
 +.syntx.ai
 +.tabbit.ai
@@ -241,6 +245,8 @@
 +.turn.livekit.cloud
 +.typesafe.ai
 +.undetectable.ai
++.v0.app
++.v0.dev
 +.vibes.ai
 +.windsurf.build
 +.windsurf.com
@@ -252,11 +258,16 @@
 ai.google.dev
 aicode.clients.google.com
 aicode.clients6.google.com
+aicode.googleapis.com
+aida.googleapis.com
+aisandbox-pa.googleapis.com
 aistudio.google.com
 alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
 alkalimakersuite-pa.clients.google.com
 alkalimakersuite-pa.clients6.google.com
+alkalimakersuiteapplets.pa.clients.google.com
+alkalimakersuiteapplets.pa.clients6.google.com
 anthropic-com.ghost.io
 anthropic.auth0.com
 anthropic.com.cdn.cloudflare.net
@@ -301,14 +312,17 @@ default.exp-tas.com
 edgeservices.bing.com
 gateway.ai.cloudflare.com
 gateway.icloud.com
+geller-pa.googleapis.com
 gemini.google.com
 geminiweb-pa.clients.google.com
 geminiweb-pa.clients6.google.com
+generativelanguage.googleapis.com
 graph.facebook.com
 gspe1-ssl.ls.apple.com
 guzzoni.apple.com
 http-intake.logs.us5.datadoghq.com
 imagine.meta.com
+labstailwind.pa.googleapis.com
 makersuite.google.com
 mj.run
 notebooklm-pa.googleapis.com

@@ -1,7 +1,7 @@
 # NAME: Google
 # AUTHOR: YYDS666
-# UPDATED: 2026-12-26 14:53:13
-# TOTAL: 968
+# UPDATED: 2026-12-28 05:40:24
+# TOTAL: 969
 +.0emm.com
 +.1e100.net
 +.1ucrs.com
@@ -25,6 +25,7 @@
 +.adwords-community.com
 +.adwords.com
 +.adwordsexpress.com
++.ai.dev
 +.ai.studio
 +.analytics-alv.google.com
 +.android
