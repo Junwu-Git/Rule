@@ -19726,6 +19726,7 @@ payload:
     - +.regiongold.com
     - +.registerhulu.com
     - +.registeridm.com
+    - +.regprivate.ru
     - +.reiporno.com
     - +.relap.mail.ru
     - +.relateiq.com
@@ -21697,6 +21698,7 @@ payload:
     - +.steemit.com
     - +.steezylist.com
     - +.steganos.com
+    - +.stel.com
     - +.stellasora.global
     - +.stellasora.jp
     - +.stepdaughter.love
@@ -23580,6 +23582,7 @@ payload:
     - +.v2.hysteria.network
     - +.v2ex.co
     - +.v2ex.com
+    - +.v2ex.pro
     - +.v2fly.org
     - +.v2ph.com
     - +.v2ray.com
@@ -26317,11 +26320,16 @@ payload:
     - +.youtube.co.id
     - +.youtube.co.il
     - +.youtube.co.in
+    - +.youtube.co.it
     - +.youtube.co.jp
     - +.youtube.co.ke
     - +.youtube.co.kr
     - +.youtube.co.ma
+    - +.youtube.co.me
+    - +.youtube.co.ni
+    - +.youtube.co.nl
     - +.youtube.co.nz
+    - +.youtube.co.rs
     - +.youtube.co.th
     - +.youtube.co.tz
     - +.youtube.co.ug
@@ -26339,6 +26347,7 @@ payload:
     - +.youtube.com.br
     - +.youtube.com.by
     - +.youtube.com.co
+    - +.youtube.com.cy
     - +.youtube.com.do
     - +.youtube.com.ec
     - +.youtube.com.ee
@@ -26352,6 +26361,7 @@ payload:
     - +.youtube.com.hr
     - +.youtube.com.jm
     - +.youtube.com.jo
+    - +.youtube.com.kh
     - +.youtube.com.kw
     - +.youtube.com.lb
     - +.youtube.com.lv
@@ -26384,6 +26394,7 @@ payload:
     - +.youtube.cz
     - +.youtube.de
     - +.youtube.dk
+    - +.youtube.ec
     - +.youtube.ee
     - +.youtube.es
     - +.youtube.fi
@@ -26392,8 +26403,10 @@ payload:
     - +.youtube.gr
     - +.youtube.gt
     - +.youtube.hk
+    - +.youtube.hn
     - +.youtube.hr
     - +.youtube.hu
+    - +.youtube.id
     - +.youtube.ie
     - +.youtube.in
     - +.youtube.iq
@@ -26404,6 +26417,7 @@ payload:
     - +.youtube.kr
     - +.youtube.kz
     - +.youtube.la
+    - +.youtube.li
     - +.youtube.lk
     - +.youtube.lt
     - +.youtube.lu
@@ -26445,6 +26459,7 @@ payload:
     - +.youtube.ug
     - +.youtube.uy
     - +.youtube.vn
+    - +.youtubebrandcast.com
     - +.youtubecisco.com
     - +.youtubeeducation.com
     - +.youtubefanfest.com
@@ -26457,6 +26472,8 @@ payload:
     - +.youtubego.in
     - +.youtubekids.com
     - +.youtubemobilesupport.com
+    - +.youtubemusic.com
+    - +.youtubetv.com
     - +.youversion.com
     - +.youversionapi.com
     - +.youwin.com
@@ -26892,6 +26909,7 @@ payload:
     - o1158394.ingest.us.sentry.io
     - o207216.ingest.sentry.io
     - o207216.ingest.us.sentry.io
+    - o30969.ingest.us.sentry.io
     - o33249.ingest.sentry.io
     - o33249.ingest.us.sentry.io
     - o4504926511693824.ingest.sentry.io
