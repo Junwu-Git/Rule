@@ -1,6 +1,6 @@
 # NAME: Google
 # AUTHOR: YYDS666
-# UPDATED: 2027-01-01 06:55:58
+# UPDATED: 2027-01-02 07:00:27
 # TOTAL: 969
 +.0emm.com
 +.1e100.net
